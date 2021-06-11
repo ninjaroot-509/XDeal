@@ -1,5 +1,4 @@
 import React, { useState, useEffect, useRef } from 'react'
-import '../App.css';
 import request from '../Components/Common/HttpRequests'
 import"react-responsive-carousel/lib/styles/carousel.min.css"; // requires a loader
 import { Carousel } from 'react-responsive-carousel';
@@ -93,7 +92,8 @@ const Home = () => {
 
 
             {/* <!--============= Banner Section Starts Here =============--> */}
-            <section className="banner-section bg_img" data-background="http://188.225.18.145/assets/images/banner/banner-bg-1.png">
+            <section className="banner-section bg_img" 
+            style={{backgroundImage: "url(" + "http://188.225.18.145/assets/images/banner/banner-bg-1.png" + ")"}}>
                 <div className="container">
                     <div className="row align-items-center justify-content-between">
                         <div className="col-lg-6 col-xl-6">
@@ -473,7 +473,8 @@ const Home = () => {
             {/* <!--============= Call In Section Starts Here =============--> */}
             <section className="call-in-section padding-top pt-max-xl-0">
                 <div className="container">
-                    <div className="call-wrapper cl-white bg_img" data-background="http://188.225.18.145/assets/images/call-in/call-bg.png">
+                    <div className="call-wrapper cl-white bg_img" 
+                    style={{backgroundImage: "url(" + "http://188.225.18.145/assets/images/call-in/call-bg.png" + ")"}}>
                         <div className="section-header">
                             <h3 className="title">Register for Free & Start Bidding Now!</h3>
                             <p>From cars to diamonds to iPhones, we have it all.</p>
@@ -638,7 +639,8 @@ const Home = () => {
 
             {/* <!--============= Popular Auction Section Starts Here =============--> */}
             <section className="popular-auction padding-top pos-rel">
-                <div className="popular-bg bg_img" data-background="http://188.225.18.145/assets/images/auction/popular/popular-bg.png"></div>
+                <div className="popular-bg bg_img" 
+                style={{backgroundImage: "url(" + "http://188.225.18.145/assets/images/auction/popular/popular-bg.png" + ")"}}></div>
                 <div className="container">
                     <div className="section-header cl-white">
                         <span className="cate">Closing Within 24 Hours</span>

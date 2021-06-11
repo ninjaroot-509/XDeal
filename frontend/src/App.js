@@ -6,7 +6,6 @@ import './css/animate.css';
 import './css/nice-select.css';
 import './css/owl.min.css';
 import './css/magnific-popup.css';
-import './css/flaticon.css';
 import './css/jquery-ui.min.css';
 // import 'bootswatch/dist/materia/bootstrap.min.css';
 // import history from './history';
@@ -21,7 +20,8 @@ import Login from './Views/Login';
 import Register from './Views/Register';
 import PrivateRoute from './Components/Common/Auth/PrivateRoute';
 import ResgisterRoute from './Components/Common/Auth/ResgisterRoute';
-import PublicRoute from './Components/Common/Auth/PublicRoute'
+import PublicRoute from './Components/Common/Auth/PublicRoute';
+import { getToken } from './Components/Common/Auth/Sessions'
 // import UserPage from './Views/UserPage';
 // import ProfileUpdate from './Views/ProfileUpdate';
 // import DepotWallet from './Views/DepotWallet';
@@ -43,7 +43,11 @@ function App() {
       <ToastProvider>
         <Router>
           <GlobalStyles />
-          <Navbar toggleTheme={toggleTheme} theme={theme}/>
+          {getToken()?
+            <Navbar toggleTheme={toggleTheme} theme={theme}/>
+            :
+            ''
+          }
           
           <Switch>
             <PrivateRoute exact path="/" component={Home} />

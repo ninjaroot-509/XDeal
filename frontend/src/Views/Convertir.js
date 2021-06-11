@@ -57,7 +57,7 @@ const Convertir = () => {
         if (montant !== undefined) {
             if (montant >= 1 && Pmontant >= 1) {
                 setLoading(true)
-                axios.post(`https://quizapay.com/api/wallet/`, formData, config)
+                axios.post(`http://localhost:8000/api/wallet/`, formData, config)
                 .then(res => {
                     setLoading(false)
                     addToast("Votre demande a ete effectuez avec succes!", {appearance: 'success', autoDismiss: true})

@@ -57,7 +57,7 @@ const DepotWallet = () => {
         if (montant !== undefined) {
             if (montant >= 1) {
                 setLoad(true)
-                axios.post(`https://quizapay.com/api/depot/`, JSON.stringify({montant: montant}), config)
+                axios.post(`http://localhost:8000/api/depot/`, JSON.stringify({montant: montant}), config)
                 .then(res => {
                     setLoad(false)
                     window.location.assign(res.data.site)

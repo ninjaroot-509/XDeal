@@ -677,6 +677,10 @@ input[type="submit"] {
     content: '';
 }
 
+.header-top-wrapper .customer-support li {
+    display: flex;
+}
+
 .section-header-2,
 .section-header-2 .left,
 .section-header-3,
@@ -689,7 +693,6 @@ input[type="submit"] {
 .header-top-wrapper,
 .header-top-wrapper .customer-support,
 .header-top-wrapper .cart-button-area,
-.header-top-wrapper .customer-support li,
 .header-wrapper,
 .menu,
 .cart-sidebar-area .single-product-item,

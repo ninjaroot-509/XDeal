@@ -72,7 +72,7 @@ const UserPage = () => {
         }
         const config = { headers: { 'Content-Type': 'application/json' } }
         if (token) config.headers['Authorization'] = `Token ${token}`
-        axios.post(`https://quizapay.com/api/profile/`, formData, config)
+        axios.post(`http://localhost:8000/api/profile/`, formData, config)
         .then(res => {
             notify()
             const userE={

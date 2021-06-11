@@ -65,7 +65,7 @@ const RetraitWallet = () => {
             if (Pmontant >= montant) {
                 if (Pmontant >= 100 && montant >= 100) {
                     setLoading(true)
-                    axios.post(`https://quizapay.com/api/retrait/`, formData, config)
+                    axios.post(`http://localhost:8000/api/retrait/`, formData, config)
                     .then(res => {
                         setLoading(false)
                         addToast("Votre demande a ete envoyer avec succes!", {appearance: 'success', autoDismiss: true})
