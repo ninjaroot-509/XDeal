@@ -21,76 +21,6 @@ const Home = () => {
 
     return (
         <>
-            {/* <!--============= Cart Section Starts Here =============--> */}
-            <div className="cart-sidebar-area">
-                <div className="top-content">
-                    <a href="index.html" className="logo">
-                        <img src="http://188.225.18.145/assets/images/logo/logo2.png" alt="logo"/>
-                    </a>
-                    <span className="side-sidebar-close-btn"><i className="fas fa-times"></i></span>
-                </div>
-                <div className="bottom-content">
-                    <div className="cart-products">
-                        <h4 className="title">Panier</h4>
-                        <div className="single-product-item">
-                            <div className="thumb">
-                                <a href="#0"><img src="http://188.225.18.145/assets/images/shop/shop01.jpg" alt="shop"/></a>
-                            </div>
-                            <div className="content">
-                                <h4 className="title"><a href="#0">Color Pencil</a></h4>
-                                <div className="price"><span className="pprice">$80.00</span> <del className="dprice">$120.00</del></div>
-                                <a href="#" className="remove-cart">Effacer</a>
-                            </div>
-                        </div>
-                        <div className="single-product-item">
-                            <div className="thumb">
-                                <a href="#0"><img src="http://188.225.18.145/assets/images/shop/shop02.jpg" alt="shop"/></a>
-                            </div>
-                            <div className="content">
-                                <h4 className="title"><a href="#0">Water Pot</a></h4>
-                                <div className="price"><span className="pprice">$80.00</span> <del className="dprice">$120.00</del></div>
-                                <a href="#" className="remove-cart">Effacer</a>
-                            </div>
-                        </div>
-                        <div className="single-product-item">
-                            <div className="thumb">
-                                <a href="#0"><img src="http://188.225.18.145/assets/images/shop/shop03.jpg" alt="shop"/></a>
-                            </div>
-                            <div className="content">
-                                <h4 className="title"><a href="#0">Art Paper</a></h4>
-                                <div className="price"><span className="pprice">$80.00</span> <del className="dprice">$120.00</del></div>
-                                <a href="#" className="remove-cart">Effacer</a>
-                            </div>
-                        </div>
-                        <div className="single-product-item">
-                            <div className="thumb">
-                                <a href="#0"><img src="http://188.225.18.145/assets/images/shop/shop04.jpg" alt="shop"/></a>
-                            </div>
-                            <div className="content">
-                                <h4 className="title"><a href="#0">Stop Watch</a></h4>
-                                <div className="price"><span className="pprice">$80.00</span> <del className="dprice">$120.00</del></div>
-                                <a href="#" className="remove-cart">Remove</a>
-                            </div>
-                        </div>
-                        <div className="single-product-item">
-                            <div className="thumb">
-                                <a href="#0"><img src="http://188.225.18.145/assets/images/shop/shop05.jpg" alt="shop"/></a>
-                            </div>
-                            <div className="content">
-                                <h4 className="title"><a href="#0">Comics Book</a></h4>
-                                <div className="price"><span className="pprice">$80.00</span> <del className="dprice">$120.00</del></div>
-                                <a href="#" className="remove-cart">Effacer</a>
-                            </div>
-                        </div>
-                        <div className="btn-wrapper text-center">
-                            <a href="#0" className="custom-button"><span>Ordonnance</span></a>
-                        </div>
-                    </div>
-                </div>
-            </div>
-            {/* <!--============= Cart Section Ends Here =============--> */}
-
-
             {/* <!--============= Banner Section Starts Here =============--> */}
             <section className="banner-section bg_img" 
             style={{backgroundImage: "url(" + "http://188.225.18.145/assets/images/banner/banner-bg-1.png" + ")"}}>
@@ -103,7 +33,7 @@ const Home = () => {
                                 <p>
                                     La vente aux enchères en ligne est l'endroit où tout le monde va à magasiner, à vendre et à donner, tout en découvrant la variété et l'abordabilité.
                                 </p>
-                                <a href="#0" className="custom-button yellow btn-large">Commencer</a>
+                                <Link to="/" className="custom-button yellow btn-large">Commencer</Link>
                             </div>
                         </div>
                         <div className="d-none d-lg-block col-lg-6">
@@ -129,36 +59,36 @@ const Home = () => {
                                 <h6 className="title pl-0 w-100">Parcourir les points forts</h6>
                             </div>
                             <div className="slider-nav">
-                                <a href="#0" className="bro-prev"><i className="flaticon-left-arrow"></i></a>
-                                <a href="#0" className="bro-next active"><i className="flaticon-right-arrow"></i></a>
+                                <Link to="/" className="bro-prev"><i className="flaticon-left-arrow"></i></Link>
+                                <Link to="/" className="bro-next active"><i className="flaticon-right-arrow"></i></Link>
                             </div>
                         </div>
                         <div className="m--15">
                             <div className="browse-slider owl-theme owl-carousel">
-                                <a href="#0" className="browse-item">
+                                <Link to="/" className="browse-item">
                                     <img src="http://188.225.18.145/assets/images/auction/01.png" alt="auction"/>
                                     <span className="info">Vehicles</span>
-                                </a>
-                                <a href="#0" className="browse-item">
+                                </Link>
+                                <Link to="/" className="browse-item">
                                     <img src="http://188.225.18.145/assets/images/auction/02.png" alt="auction"/>
                                     <span className="info">Jewelry</span>
-                                </a>
-                                <a href="#0" className="browse-item">
+                                </Link>
+                                <Link to="/" className="browse-item">
                                     <img src="http://188.225.18.145/assets/images/auction/03.png" alt="auction"/>
                                     <span className="info">Watches</span>
-                                </a>
-                                <a href="#0" className="browse-item">
+                                </Link>
+                                <Link to="/" className="browse-item">
                                     <img src="http://188.225.18.145/assets/images/auction/04.png" alt="auction"/>
                                     <span className="info">Electronics</span>
-                                </a>
-                                <a href="#0" className="browse-item">
+                                </Link>
+                                <Link to="/" className="browse-item">
                                     <img src="http://188.225.18.145/assets/images/auction/05.png" alt="auction"/>
                                     <span className="info">Sports</span>
-                                </a>
-                                <a href="#0" className="browse-item">
+                                </Link>
+                                <Link to="/" className="browse-item">
                                     <img src="http://188.225.18.145/assets/images/auction/06.png" alt="auction"/>
                                     <span className="info">Real Estate</span>
-                                </a>
+                                </Link>
                             </div>
                         </div>
                     </div>
@@ -179,24 +109,24 @@ const Home = () => {
                                     <p>We offer affordable Vehicles</p>
                                 </div>
                             </div>
-                            <a href="#0" className="normal-button">View All</a>
+                            <Link to="/" className="normal-button">View All</Link>
                         </div>
-                        <div className="row justify-content-center mb-30-none">
+                        <div className="row justify-content-">
                             <div className="col-sm-10 col-md-6 col-lg-4">
                                 <div className="auction-item-2">
                                     <div className="auction-thumb">
-                                        <a href="product-details.html"><img src="http://188.225.18.145/assets/images/auction/car/auction-1.jpg" alt="car"/></a>
-                                        <a href="#0" className="rating"><i className="far fa-star"></i></a>
-                                        <a href="#0" className="bid"><i className="flaticon-auction"></i></a>
+                                        <Link to="/"><img src="http://188.225.18.145/assets/images/auction/car/auction-1.jpg" alt="car"/></Link>
+                                        <Link to="/" className="rating"><i className="far fa-star"></i></Link>
+                                        <Link to="/" className="bid"><i className="fas fa-gavel"></i></Link>
                                     </div>
                                     <div className="auction-content">
                                         <h6 className="title">
-                                            <a href="product-details.html">2018 Hyundai Sonata</a>
+                                            <Link to="/">2018 Hyundai Sonata</Link>
                                         </h6>
                                         <div className="bid-area">
                                             <div className="bid-amount">
                                                 <div className="icon">
-                                                    <i className="flaticon-auction"></i>
+                                                    <i className="fas fa-gavel"></i>
                                                 </div>
                                                 <div className="amount-content">
                                                     <div className="current">Current Bid</div>
@@ -205,7 +135,7 @@ const Home = () => {
                                             </div>
                                             <div className="bid-amount">
                                                 <div className="icon">
-                                                    <i className="flaticon-money"></i>
+                                                    <i className="fas fa-dollar-sign"></i>
                                                 </div>
                                                 <div className="amount-content">
                                                     <div className="current">Buy Now</div>
@@ -214,13 +144,11 @@ const Home = () => {
                                             </div>
                                         </div>
                                         <div className="countdown-area">
-                                            <div className="countdown">
-                                                <div id="bid_counter26"></div>
-                                            </div>
+                                            <div className="countdown">24h</div>
                                             <span className="total-bids">30 Bids</span>
                                         </div>
                                         <div className="text-center">
-                                            <a href="#0" className="custom-button">Submit a bid</a>
+                                            <Link to="/" className="custom-button">Placer mon offre</Link>
                                         </div>
                                     </div>
                                 </div>
@@ -228,18 +156,18 @@ const Home = () => {
                             <div className="col-sm-10 col-md-6 col-lg-4">
                                 <div className="auction-item-2">
                                     <div className="auction-thumb">
-                                        <a href="product-details.html"><img src="http://188.225.18.145/assets/images/auction/car/auction-2.jpg" alt="car"/></a>
-                                        <a href="#0" className="rating"><i className="far fa-star"></i></a>
-                                        <a href="#0" className="bid"><i className="flaticon-auction"></i></a>
+                                        <Link to="/"><img src="http://188.225.18.145/assets/images/auction/car/auction-2.jpg" alt="car"/></Link>
+                                        <Link to="/" className="rating"><i className="far fa-star"></i></Link>
+                                        <Link to="/" className="bid"><i className="fas fa-gavel"></i></Link>
                                     </div>
                                     <div className="auction-content">
                                         <h6 className="title">
-                                            <a href="product-details.html">2018 Nissan Versa, S</a>
+                                            <Link to="/">2018 Nissan Versa, S</Link>
                                         </h6>
                                         <div className="bid-area">
                                             <div className="bid-amount">
                                                 <div className="icon">
-                                                    <i className="flaticon-auction"></i>
+                                                    <i className="fas fa-gavel"></i>
                                                 </div>
                                                 <div className="amount-content">
                                                     <div className="current">Current Bid</div>
@@ -248,7 +176,7 @@ const Home = () => {
                                             </div>
                                             <div className="bid-amount">
                                                 <div className="icon">
-                                                    <i className="flaticon-money"></i>
+                                                    <i className="fas fa-dollar-sign"></i>
                                                 </div>
                                                 <div className="amount-content">
                                                     <div className="current">Buy Now</div>
@@ -257,13 +185,11 @@ const Home = () => {
                                             </div>
                                         </div>
                                         <div className="countdown-area">
-                                            <div className="countdown">
-                                                <div id="bid_counter27"></div>
-                                            </div>
+                                            <div className="countdown">24h</div>
                                             <span className="total-bids">30 Bids</span>
                                         </div>
                                         <div className="text-center">
-                                            <a href="#0" className="custom-button">Submit a bid</a>
+                                            <Link to="/" className="custom-button">Placer mon offre</Link>
                                         </div>
                                     </div>
                                 </div>
@@ -271,18 +197,18 @@ const Home = () => {
                             <div className="col-sm-10 col-md-6 col-lg-4">
                                 <div className="auction-item-2">
                                     <div className="auction-thumb">
-                                        <a href="product-details.html"><img src="http://188.225.18.145/assets/images/auction/car/auction-3.jpg" alt="car"/></a>
-                                        <a href="#0" className="rating"><i className="far fa-star"></i></a>
-                                        <a href="#0" className="bid"><i className="flaticon-auction"></i></a>
+                                        <Link to="/"><img src="http://188.225.18.145/assets/images/auction/car/auction-3.jpg" alt="car"/></Link>
+                                        <Link to="/" className="rating"><i className="far fa-star"></i></Link>
+                                        <Link to="/" className="bid"><i className="fas fa-gavel"></i></Link>
                                     </div>
                                     <div className="auction-content">
                                         <h6 className="title">
-                                            <a href="product-details.html">2018 Honda Accord, Sport</a>
+                                            <Link to="/">2018 Honda Accord, Sport</Link>
                                         </h6>
                                         <div className="bid-area">
                                             <div className="bid-amount">
                                                 <div className="icon">
-                                                    <i className="flaticon-auction"></i>
+                                                    <i className="fas fa-gavel"></i>
                                                 </div>
                                                 <div className="amount-content">
                                                     <div className="current">Current Bid</div>
@@ -291,7 +217,7 @@ const Home = () => {
                                             </div>
                                             <div className="bid-amount">
                                                 <div className="icon">
-                                                    <i className="flaticon-money"></i>
+                                                    <i className="fas fa-dollar-sign"></i>
                                                 </div>
                                                 <div className="amount-content">
                                                     <div className="current">Buy Now</div>
@@ -300,13 +226,11 @@ const Home = () => {
                                             </div>
                                         </div>
                                         <div className="countdown-area">
-                                            <div className="countdown">
-                                                <div id="bid_counter28"></div>
-                                            </div>
+                                            <div className="countdown">24h</div>
                                             <span className="total-bids">30 Bids</span>
                                         </div>
                                         <div className="text-center">
-                                            <a href="#0" className="custom-button">Submit a bid</a>
+                                            <Link to="/" className="custom-button">Placer mon offre</Link>
                                         </div>
                                     </div>
                                 </div>
@@ -332,24 +256,24 @@ const Home = () => {
                                 <p>Online jewelry auctions where you can bid now and save money</p>
                             </div>
                         </div>
-                        <a href="#0" className="normal-button">View All</a>
+                        <Link to="/" className="normal-button">View All</Link>
                     </div>
-                    <div className="row justify-content-center mb-30-none">
+                    <div className="row justify-content-">
                         <div className="col-sm-10 col-md-6 col-lg-4">
                             <div className="auction-item-2">
                                 <div className="auction-thumb">
-                                    <a href="product-details.html"><img src="http://188.225.18.145/assets/images/auction/jewelry/auction-1.jpg" alt="jewelry"/></a>
-                                    <a href="#0" className="rating"><i className="far fa-star"></i></a>
-                                    <a href="#0" className="bid"><i className="flaticon-auction"></i></a>
+                                    <Link to="/"><img src="http://188.225.18.145/assets/images/auction/jewelry/auction-1.jpg" alt="jewelry"/></Link>
+                                    <Link to="/" className="rating"><i className="far fa-star"></i></Link>
+                                    <Link to="/" className="bid"><i className="fas fa-gavel"></i></Link>
                                 </div>
                                 <div className="auction-content">
                                     <h6 className="title">
-                                        <a href="product-details.html">Gold Ring With Clear Stones</a>
+                                        <Link to="/">Gold Ring With Clear Stones</Link>
                                     </h6>
                                     <div className="bid-area">
                                         <div className="bid-amount">
                                             <div className="icon">
-                                                <i className="flaticon-auction"></i>
+                                                <i className="fas fa-gavel"></i>
                                             </div>
                                             <div className="amount-content">
                                                 <div className="current">Current Bid</div>
@@ -358,7 +282,7 @@ const Home = () => {
                                         </div>
                                         <div className="bid-amount">
                                             <div className="icon">
-                                                <i className="flaticon-money"></i>
+                                                <i className="fas fa-dollar-sign"></i>
                                             </div>
                                             <div className="amount-content">
                                                 <div className="current">Buy Now</div>
@@ -367,13 +291,11 @@ const Home = () => {
                                         </div>
                                     </div>
                                     <div className="countdown-area">
-                                        <div className="countdown">
-                                            <div id="bid_counter23"></div>
-                                        </div>
+                                        <div className="countdown">24h</div>
                                         <span className="total-bids">30 Bids</span>
                                     </div>
                                     <div className="text-center">
-                                        <a href="#0" className="custom-button">Submit a bid</a>
+                                        <Link to="/" className="custom-button">Placer mon offre</Link>
                                     </div>
                                 </div>
                             </div>
@@ -381,18 +303,18 @@ const Home = () => {
                         <div className="col-sm-10 col-md-6 col-lg-4">
                             <div className="auction-item-2">
                                 <div className="auction-thumb">
-                                    <a href="product-details.html"><img src="http://188.225.18.145/assets/images/auction/jewelry/auction-2.jpg" alt="jewelry"/></a>
-                                    <a href="#0" className="rating"><i className="far fa-star"></i></a>
-                                    <a href="#0" className="bid"><i className="flaticon-auction"></i></a>
+                                    <Link to="/"><img src="http://188.225.18.145/assets/images/auction/jewelry/auction-2.jpg" alt="jewelry"/></Link>
+                                    <Link to="/" className="rating"><i className="far fa-star"></i></Link>
+                                    <Link to="/" className="bid"><i className="fas fa-gavel"></i></Link>
                                 </div>
                                 <div className="auction-content">
                                     <h6 className="title">
-                                        <a href="product-details.html">Ring With Clear Stone Accents</a>
+                                        <Link to="/">Ring With Clear Stone Accents</Link>
                                     </h6>
                                     <div className="bid-area">
                                         <div className="bid-amount">
                                             <div className="icon">
-                                                <i className="flaticon-auction"></i>
+                                                <i className="fas fa-gavel"></i>
                                             </div>
                                             <div className="amount-content">
                                                 <div className="current">Current Bid</div>
@@ -401,7 +323,7 @@ const Home = () => {
                                         </div>
                                         <div className="bid-amount">
                                             <div className="icon">
-                                                <i className="flaticon-money"></i>
+                                                <i className="fas fa-dollar-sign"></i>
                                             </div>
                                             <div className="amount-content">
                                                 <div className="current">Buy Now</div>
@@ -410,13 +332,11 @@ const Home = () => {
                                         </div>
                                     </div>
                                     <div className="countdown-area">
-                                        <div className="countdown">
-                                            <div id="bid_counter24"></div>
-                                        </div>
+                                        <div className="countdown">24h</div>
                                         <span className="total-bids">30 Bids</span>
                                     </div>
                                     <div className="text-center">
-                                        <a href="#0" className="custom-button">Submit a bid</a>
+                                        <Link to="/" className="custom-button">Placer mon offre</Link>
                                     </div>
                                 </div>
                             </div>
@@ -424,18 +344,18 @@ const Home = () => {
                         <div className="col-sm-10 col-md-6 col-lg-4">
                             <div className="auction-item-2">
                                 <div className="auction-thumb">
-                                    <a href="product-details.html"><img src="http://188.225.18.145/assets/images/auction/jewelry/auction-3.jpg" alt="jewelry"/></a>
-                                    <a href="#0" className="rating"><i className="far fa-star"></i></a>
-                                    <a href="#0" className="bid"><i className="flaticon-auction"></i></a>
+                                    <Link to="/"><img src="http://188.225.18.145/assets/images/auction/jewelry/auction-3.jpg" alt="jewelry"/></Link>
+                                    <Link to="/" className="rating"><i className="far fa-star"></i></Link>
+                                    <Link to="/" className="bid"><i className="fas fa-gavel"></i></Link>
                                 </div>
                                 <div className="auction-content">
                                     <h6 className="title">
-                                        <a href="product-details.html">Gold Ring With Clear Stones</a>
+                                        <Link to="/">Gold Ring With Clear Stones</Link>
                                     </h6>
                                     <div className="bid-area">
                                         <div className="bid-amount">
                                             <div className="icon">
-                                                <i className="flaticon-auction"></i>
+                                                <i className="fas fa-gavel"></i>
                                             </div>
                                             <div className="amount-content">
                                                 <div className="current">Current Bid</div>
@@ -444,7 +364,7 @@ const Home = () => {
                                         </div>
                                         <div className="bid-amount">
                                             <div className="icon">
-                                                <i className="flaticon-money"></i>
+                                                <i className="fas fa-dollar-sign"></i>
                                             </div>
                                             <div className="amount-content">
                                                 <div className="current">Buy Now</div>
@@ -453,13 +373,11 @@ const Home = () => {
                                         </div>
                                     </div>
                                     <div className="countdown-area">
-                                        <div className="countdown">
-                                            <div id="bid_counter25"></div>
-                                        </div>
+                                        <div className="countdown">24h</div>
                                         <span className="total-bids">30 Bids</span>
                                     </div>
                                     <div className="text-center">
-                                        <a href="#0" className="custom-button">Submit a bid</a>
+                                        <Link to="/" className="custom-button">Placer mon offre</Link>
                                     </div>
                                 </div>
                             </div>
@@ -479,7 +397,7 @@ const Home = () => {
                             <h3 className="title">Register for Free & Start Bidding Now!</h3>
                             <p>From cars to diamonds to iPhones, we have it all.</p>
                         </div>
-                        <a href="sign-up.html" className="custom-button white">Register</a>
+                        <Link to="/sign-up.html" className="custom-button white">Register</Link>
                     </div>
                 </div>
             </section>
@@ -499,24 +417,24 @@ const Home = () => {
                                 <p>Shop for men & women designer brand watches</p>
                             </div>
                         </div>
-                        <a href="#0" className="normal-button">View All</a>
+                        <Link to="/" className="normal-button">View All</Link>
                     </div>
-                    <div className="row justify-content-center mb-30-none">
+                    <div className="row justify-content-">
                         <div className="col-sm-10 col-md-6 col-lg-4">
                             <div className="auction-item-2">
                                 <div className="auction-thumb">
-                                    <a href="product-details.html"><img src="http://188.225.18.145/assets/images/auction/watches/auction-1.jpg" alt="watches"/></a>
-                                    <a href="#0" className="rating"><i className="far fa-star"></i></a>
-                                    <a href="#0" className="bid"><i className="flaticon-auction"></i></a>
+                                    <Link to="/"><img src="http://188.225.18.145/assets/images/auction/watches/auction-1.jpg" alt="watches"/></Link>
+                                    <Link to="/" className="rating"><i className="far fa-star"></i></Link>
+                                    <Link to="/" className="bid"><i className="fas fa-gavel"></i></Link>
                                 </div>
                                 <div className="auction-content">
                                     <h6 className="title">
-                                        <a href="product-details.html">Vintage Rolex</a>
+                                        <Link to="/">Vintage Rolex</Link>
                                     </h6>
                                     <div className="bid-area">
                                         <div className="bid-amount">
                                             <div className="icon">
-                                                <i className="flaticon-auction"></i>
+                                                <i className="fas fa-gavel"></i>
                                             </div>
                                             <div className="amount-content">
                                                 <div className="current">Current Bid</div>
@@ -525,7 +443,7 @@ const Home = () => {
                                         </div>
                                         <div className="bid-amount">
                                             <div className="icon">
-                                                <i className="flaticon-money"></i>
+                                                <i className="fas fa-dollar-sign"></i>
                                             </div>
                                             <div className="amount-content">
                                                 <div className="current">Buy Now</div>
@@ -534,13 +452,11 @@ const Home = () => {
                                         </div>
                                     </div>
                                     <div className="countdown-area">
-                                        <div className="countdown">
-                                            <div id="bid_counter20"></div>
-                                        </div>
+                                        <div className="countdown">24h</div>
                                         <span className="total-bids">30 Bids</span>
                                     </div>
                                     <div className="text-center">
-                                        <a href="#0" className="custom-button">Submit a bid</a>
+                                        <Link to="/" className="custom-button">Placer mon offre</Link>
                                     </div>
                                 </div>
                             </div>
@@ -548,18 +464,18 @@ const Home = () => {
                         <div className="col-sm-10 col-md-6 col-lg-4">
                             <div className="auction-item-2">
                                 <div className="auction-thumb">
-                                    <a href="product-details.html"><img src="http://188.225.18.145/assets/images/auction/watches/auction-2.jpg" alt="watches"/></a>
-                                    <a href="#0" className="rating"><i className="far fa-star"></i></a>
-                                    <a href="#0" className="bid"><i className="flaticon-auction"></i></a>
+                                    <Link to="/"><img src="http://188.225.18.145/assets/images/auction/watches/auction-2.jpg" alt="watches"/></Link>
+                                    <Link to="/" className="rating"><i className="far fa-star"></i></Link>
+                                    <Link to="/" className="bid"><i className="fas fa-gavel"></i></Link>
                                 </div>
                                 <div className="auction-content">
                                     <h6 className="title">
-                                        <a href="product-details.html">Lady’s Vintage Rolex Datejust</a>
+                                        <Link to="/">Lady’s Vintage Rolex Datejust</Link>
                                     </h6>
                                     <div className="bid-area">
                                         <div className="bid-amount">
                                             <div className="icon">
-                                                <i className="flaticon-auction"></i>
+                                                <i className="fas fa-gavel"></i>
                                             </div>
                                             <div className="amount-content">
                                                 <div className="current">Current Bid</div>
@@ -568,7 +484,7 @@ const Home = () => {
                                         </div>
                                         <div className="bid-amount">
                                             <div className="icon">
-                                                <i className="flaticon-money"></i>
+                                                <i className="fas fa-dollar-sign"></i>
                                             </div>
                                             <div className="amount-content">
                                                 <div className="current">Buy Now</div>
@@ -577,13 +493,11 @@ const Home = () => {
                                         </div>
                                     </div>
                                     <div className="countdown-area">
-                                        <div className="countdown">
-                                            <div id="bid_counter21"></div>
-                                        </div>
+                                        <div className="countdown">24h</div>
                                         <span className="total-bids">30 Bids</span>
                                     </div>
                                     <div className="text-center">
-                                        <a href="#0" className="custom-button">Submit a bid</a>
+                                        <Link to="/" className="custom-button">Placer mon offre</Link>
                                     </div>
                                 </div>
                             </div>
@@ -591,18 +505,18 @@ const Home = () => {
                         <div className="col-sm-10 col-md-6 col-lg-4">
                             <div className="auction-item-2">
                                 <div className="auction-thumb">
-                                    <a href="product-details.html"><img src="http://188.225.18.145/assets/images/auction/watches/auction-3.jpg" alt="watches"/></a>
-                                    <a href="#0" className="rating"><i className="far fa-star"></i></a>
-                                    <a href="#0" className="bid"><i className="flaticon-auction"></i></a>
+                                    <Link to="/"><img src="http://188.225.18.145/assets/images/auction/watches/auction-3.jpg" alt="watches"/></Link>
+                                    <Link to="/" className="rating"><i className="far fa-star"></i></Link>
+                                    <Link to="/" className="bid"><i className="fas fa-gavel"></i></Link>
                                 </div>
                                 <div className="auction-content">
                                     <h6 className="title">
-                                        <a href="product-details.html">Lady’s Retro Diamond</a>
+                                        <Link to="/">Lady’s Retro Diamond</Link>
                                     </h6>
                                     <div className="bid-area">
                                         <div className="bid-amount">
                                             <div className="icon">
-                                                <i className="flaticon-auction"></i>
+                                                <i className="fas fa-gavel"></i>
                                             </div>
                                             <div className="amount-content">
                                                 <div className="current">Current Bid</div>
@@ -611,7 +525,7 @@ const Home = () => {
                                         </div>
                                         <div className="bid-amount">
                                             <div className="icon">
-                                                <i className="flaticon-money"></i>
+                                                <i className="fas fa-dollar-sign"></i>
                                             </div>
                                             <div className="amount-content">
                                                 <div className="current">Buy Now</div>
@@ -620,13 +534,11 @@ const Home = () => {
                                         </div>
                                     </div>
                                     <div className="countdown-area">
-                                        <div className="countdown">
-                                            <div id="bid_counter22"></div>
-                                        </div>
+                                        <div className="countdown">24h</div>
                                         <span className="total-bids">30 Bids</span>
                                     </div>
                                     <div className="text-center">
-                                        <a href="#0" className="custom-button">Submit a bid</a>
+                                        <Link to="/" className="custom-button">Placer mon offre</Link>
                                     </div>
                                 </div>
                             </div>
@@ -648,20 +560,20 @@ const Home = () => {
                         <p>Bid and win great deals,Our auction process is simple, efficient, and transparent.</p>
                     </div>
                     <div className="popular-auction-wrapper">
-                        <div className="row justify-content-center mb-30-none">
+                        <div className="row justify-content-">
                             <div className="col-lg-6">
                                 <div className="auction-item-3">
                                     <div className="auction-thumb">
-                                        <a href="product-details.html"><img src="http://188.225.18.145/assets/images/auction/popular/auction-1.jpg" alt="popular"/></a>
-                                        <a href="#0" className="bid"><i className="flaticon-auction"></i></a>
+                                        <Link to="/"><img src="http://188.225.18.145/assets/images/auction/popular/auction-1.jpg" alt="popular"/></Link>
+                                        <Link to="/" className="bid"><i className="fas fa-gavel"></i></Link>
                                     </div>
                                     <div className="auction-content">
                                         <h6 className="title">
-                                            <a href="product-details.html">Apple Macbook Pro Laptop</a>
+                                            <Link to="/">Apple Macbook Pro Laptop</Link>
                                         </h6>
                                         <div className="bid-amount">
                                             <div className="icon">
-                                                <i className="flaticon-auction"></i>
+                                                <i className="fas fa-gavel"></i>
                                             </div>
                                             <div className="amount-content">
                                                 <div className="current">Current Bid</div>
@@ -677,17 +589,17 @@ const Home = () => {
                             <div className="col-lg-6">
                                 <div className="auction-item-3">
                                     <div className="auction-thumb">
-                                        <a href="product-details.html"><img src="http://188.225.18.145/assets/images/auction/popular/auction-2.jpg" alt="popular"/></a>
-                                        <a href="#0" className="bid"><i className="flaticon-auction"></i></a>
+                                        <Link to="/"><img src="http://188.225.18.145/assets/images/auction/popular/auction-2.jpg" alt="popular"/></Link>
+                                        <Link to="/" className="bid"><i className="fas fa-gavel"></i></Link>
                                     </div>
                                     <div className="auction-content">
                                         <h6 className="title">
-                                            <a href="product-details.html">Canon EOS Rebel T6I
-                                                Digital Camera</a>
+                                            <Link to="/">Canon EOS Rebel T6I
+                                                Digital Camera</Link>
                                         </h6>
                                         <div className="bid-amount">
                                             <div className="icon">
-                                                <i className="flaticon-auction"></i>
+                                                <i className="fas fa-gavel"></i>
                                             </div>
                                             <div className="amount-content">
                                                 <div className="current">Current Bid</div>
@@ -703,17 +615,17 @@ const Home = () => {
                             <div className="col-lg-6">
                                 <div className="auction-item-3">
                                     <div className="auction-thumb">
-                                        <a href="product-details.html"><img src="http://188.225.18.145/assets/images/auction/popular/auction-3.jpg" alt="popular"/></a>
-                                        <a href="#0" className="bid"><i className="flaticon-auction"></i></a>
+                                        <Link to="/"><img src="http://188.225.18.145/assets/images/auction/popular/auction-3.jpg" alt="popular"/></Link>
+                                        <Link to="/" className="bid"><i className="fas fa-gavel"></i></Link>
                                     </div>
                                     <div className="auction-content">
                                         <h6 className="title">
-                                            <a href="product-details.html">14k Gold Geneve Watch,
-                                                24.5g</a>
+                                            <Link to="/">14k Gold Geneve Watch,
+                                                24.5g</Link>
                                         </h6>
                                         <div className="bid-amount">
                                             <div className="icon">
-                                                <i className="flaticon-auction"></i>
+                                                <i className="fas fa-gavel"></i>
                                             </div>
                                             <div className="amount-content">
                                                 <div className="current">Current Bid</div>
@@ -729,17 +641,17 @@ const Home = () => {
                             <div className="col-lg-6">
                                 <div className="auction-item-3">
                                     <div className="auction-thumb">
-                                        <a href="product-details.html"><img src="http://188.225.18.145/assets/images/auction/popular/auction-4.jpg" alt="popular"/></a>
-                                        <a href="#0" className="bid"><i className="flaticon-auction"></i></a>
+                                        <Link to="/"><img src="http://188.225.18.145/assets/images/auction/popular/auction-4.jpg" alt="popular"/></Link>
+                                        <Link to="/" className="bid"><i className="fas fa-gavel"></i></Link>
                                     </div>
                                     <div className="auction-content">
                                         <h6 className="title">
-                                            <a href="product-details.html">14K White Gold 185.60
-                                                Grams 5.95 Carats</a>
+                                            <Link to="/">14K White Gold 185.60
+                                                Grams 5.95 Carats</Link>
                                         </h6>
                                         <div className="bid-amount">
                                             <div className="icon">
-                                                <i className="flaticon-auction"></i>
+                                                <i className="fas fa-gavel"></i>
                                             </div>
                                             <div className="amount-content">
                                                 <div className="current">Current Bid</div>
@@ -755,17 +667,17 @@ const Home = () => {
                             <div className="col-lg-6">
                                 <div className="auction-item-3">
                                     <div className="auction-thumb">
-                                        <a href="product-details.html"><img src="http://188.225.18.145/assets/images/auction/popular/auction-5.jpg" alt="popular"/></a>
-                                        <a href="#0" className="bid"><i className="flaticon-auction"></i></a>
+                                        <Link to="/"><img src="http://188.225.18.145/assets/images/auction/popular/auction-5.jpg" alt="popular"/></Link>
+                                        <Link to="/" className="bid"><i className="fas fa-gavel"></i></Link>
                                     </div>
                                     <div className="auction-content">
                                         <h6 className="title">
-                                            <a href="product-details.html">2009 Toyota Prius
-                                                (Medford, NY 11763)</a>
+                                            <Link to="/">2009 Toyota Prius
+                                                (Medford, NY 11763)</Link>
                                         </h6>
                                         <div className="bid-amount">
                                             <div className="icon">
-                                                <i className="flaticon-auction"></i>
+                                                <i className="fas fa-gavel"></i>
                                             </div>
                                             <div className="amount-content">
                                                 <div className="current">Current Bid</div>
@@ -781,17 +693,17 @@ const Home = () => {
                             <div className="col-lg-6">
                                 <div className="auction-item-3">
                                     <div className="auction-thumb">
-                                        <a href="product-details.html"><img src="http://188.225.18.145/assets/images/auction/popular/auction-6.jpg" alt="popular"/></a>
-                                        <a href="#0" className="bid"><i className="flaticon-auction"></i></a>
+                                        <Link to="/"><img src="http://188.225.18.145/assets/images/auction/popular/auction-6.jpg" alt="popular"/></Link>
+                                        <Link to="/" className="bid"><i className="fas fa-gavel"></i></Link>
                                     </div>
                                     <div className="auction-content">
                                         <h6 className="title">
-                                            <a href="product-details.html">.6 Gram Pure Gold
-                                                Nugget</a>
+                                            <Link to="/">.6 Gram Pure Gold
+                                                Nugget</Link>
                                         </h6>
                                         <div className="bid-amount">
                                             <div className="icon">
-                                                <i className="flaticon-auction"></i>
+                                                <i className="fas fa-gavel"></i>
                                             </div>
                                             <div className="amount-content">
                                                 <div className="current">Current Bid</div>
@@ -825,24 +737,24 @@ const Home = () => {
                                 <p>Discover rare, foreign, & ancient coins that are worth collecting</p>
                             </div>
                         </div>
-                        <a href="#0" className="normal-button">View All</a>
+                        <Link to="/" className="normal-button">View All</Link>
                     </div>
-                    <div className="row justify-content-center mb-30-none">
+                    <div className="row justify-content-">
                         <div className="col-sm-10 col-md-6 col-lg-4">
                             <div className="auction-item-2">
                                 <div className="auction-thumb">
-                                    <a href="product-details.html"><img src="http://188.225.18.145/assets/images/auction/coins/auction-1.jpg" alt="coin"/></a>
-                                    <a href="#0" className="rating"><i className="far fa-star"></i></a>
-                                    <a href="#0" className="bid"><i className="flaticon-auction"></i></a>
+                                    <Link to="/"><img src="http://188.225.18.145/assets/images/auction/coins/auction-1.jpg" alt="coin"/></Link>
+                                    <Link to="/" className="rating"><i className="far fa-star"></i></Link>
+                                    <Link to="/" className="bid"><i className="fas fa-gavel"></i></Link>
                                 </div>
                                 <div className="auction-content">
                                     <h6 className="title">
-                                        <a href="product-details.html">Ancient & World Coins</a>
+                                        <Link to="/">Ancient & World Coins</Link>
                                     </h6>
                                     <div className="bid-area">
                                         <div className="bid-amount">
                                             <div className="icon">
-                                                <i className="flaticon-auction"></i>
+                                                <i className="fas fa-gavel"></i>
                                             </div>
                                             <div className="amount-content">
                                                 <div className="current">Current Bid</div>
@@ -851,7 +763,7 @@ const Home = () => {
                                         </div>
                                         <div className="bid-amount">
                                             <div className="icon">
-                                                <i className="flaticon-money"></i>
+                                                <i className="fas fa-dollar-sign"></i>
                                             </div>
                                             <div className="amount-content">
                                                 <div className="current">Buy Now</div>
@@ -860,13 +772,11 @@ const Home = () => {
                                         </div>
                                     </div>
                                     <div className="countdown-area">
-                                        <div className="countdown">
-                                            <div id="bid_counter17"></div>
-                                        </div>
+                                        <div className="countdown">24h</div>
                                         <span className="total-bids">30 Bids</span>
                                     </div>
                                     <div className="text-center">
-                                        <a href="#0" className="custom-button">Submit a bid</a>
+                                        <Link to="/" className="custom-button">Placer mon offre</Link>
                                     </div>
                                 </div>
                             </div>
@@ -874,18 +784,18 @@ const Home = () => {
                         <div className="col-sm-10 col-md-6 col-lg-4">
                             <div className="auction-item-2">
                                 <div className="auction-thumb">
-                                    <a href="product-details.html"><img src="http://188.225.18.145/assets/images/auction/coins/auction-2.jpg" alt="coin"/></a>
-                                    <a href="#0" className="rating"><i className="far fa-star"></i></a>
-                                    <a href="#0" className="bid"><i className="flaticon-auction"></i></a>
+                                    <Link to="/"><img src="http://188.225.18.145/assets/images/auction/coins/auction-2.jpg" alt="coin"/></Link>
+                                    <Link to="/" className="rating"><i className="far fa-star"></i></Link>
+                                    <Link to="/" className="bid"><i className="fas fa-gavel"></i></Link>
                                 </div>
                                 <div className="auction-content">
                                     <h6 className="title">
-                                        <a href="product-details.html">2018 Hyundai Sonata</a>
+                                        <Link to="/">2018 Hyundai Sonata</Link>
                                     </h6>
                                     <div className="bid-area">
                                         <div className="bid-amount">
                                             <div className="icon">
-                                                <i className="flaticon-auction"></i>
+                                                <i className="fas fa-gavel"></i>
                                             </div>
                                             <div className="amount-content">
                                                 <div className="current">Current Bid</div>
@@ -894,7 +804,7 @@ const Home = () => {
                                         </div>
                                         <div className="bid-amount">
                                             <div className="icon">
-                                                <i className="flaticon-money"></i>
+                                                <i className="fas fa-dollar-sign"></i>
                                             </div>
                                             <div className="amount-content">
                                                 <div className="current">Buy Now</div>
@@ -903,13 +813,11 @@ const Home = () => {
                                         </div>
                                     </div>
                                     <div className="countdown-area">
-                                        <div className="countdown">
-                                            <div id="bid_counter18"></div>
-                                        </div>
+                                        <div className="countdown">24h</div>
                                         <span className="total-bids">30 Bids</span>
                                     </div>
                                     <div className="text-center">
-                                        <a href="#0" className="custom-button">Submit a bid</a>
+                                        <Link to="/" className="custom-button">Placer mon offre</Link>
                                     </div>
                                 </div>
                             </div>
@@ -917,18 +825,18 @@ const Home = () => {
                         <div className="col-sm-10 col-md-6 col-lg-4">
                             <div className="auction-item-2">
                                 <div className="auction-thumb">
-                                    <a href="product-details.html"><img src="http://188.225.18.145/assets/images/auction/coins/auction-3.jpg" alt="coin"/></a>
-                                    <a href="#0" className="rating"><i className="far fa-star"></i></a>
-                                    <a href="#0" className="bid"><i className="flaticon-auction"></i></a>
+                                    <Link to="/"><img src="http://188.225.18.145/assets/images/auction/coins/auction-3.jpg" alt="coin"/></Link>
+                                    <Link to="/" className="rating"><i className="far fa-star"></i></Link>
+                                    <Link to="/" className="bid"><i className="fas fa-gavel"></i></Link>
                                 </div>
                                 <div className="auction-content">
                                     <h6 className="title">
-                                        <a href="product-details.html">2018 Hyundai Sonata</a>
+                                        <Link to="/">2018 Hyundai Sonata</Link>
                                     </h6>
                                     <div className="bid-area">
                                         <div className="bid-amount">
                                             <div className="icon">
-                                                <i className="flaticon-auction"></i>
+                                                <i className="fas fa-gavel"></i>
                                             </div>
                                             <div className="amount-content">
                                                 <div className="current">Current Bid</div>
@@ -937,7 +845,7 @@ const Home = () => {
                                         </div>
                                         <div className="bid-amount">
                                             <div className="icon">
-                                                <i className="flaticon-money"></i>
+                                                <i className="fas fa-dollar-sign"></i>
                                             </div>
                                             <div className="amount-content">
                                                 <div className="current">Buy Now</div>
@@ -946,13 +854,11 @@ const Home = () => {
                                         </div>
                                     </div>
                                     <div className="countdown-area">
-                                        <div className="countdown">
-                                            <div id="bid_counter19"></div>
-                                        </div>
+                                        <div className="countdown">24h</div>
                                         <span className="total-bids">30 Bids</span>
                                     </div>
                                     <div className="text-center">
-                                        <a href="#0" className="custom-button">Submit a bid</a>
+                                        <Link to="/" className="custom-button">Placer mon offre</Link>
                                     </div>
                                 </div>
                             </div>
@@ -977,22 +883,22 @@ const Home = () => {
                                 <p>Find auctions for Homes, Condos, Residential & Commercial Properties.</p>
                             </div>
                         </div>
-                        <a href="#0" className="normal-button">View All</a>
+                        <Link to="/" className="normal-button">View All</Link>
                     </div>
-                    <div className="auction-slider-4 owl-theme owl-carousel">
+                    <Carousel className="auction-slider-4 owl-theme owl-carousel">
                         <div className="auction-item-4">
                             <div className="auction-thumb">
-                                <a href="product-details.html"><img src="http://188.225.18.145/assets/images/auction/realstate/auction-1.png" alt="realstate"/></a>
-                                <a href="#0" className="bid"><i className="flaticon-auction"></i></a>
+                                <Link to="/"><img src="http://188.225.18.145/assets/images/auction/realstate/auction-1.png" alt="realstate"/></Link>
+                                <Link to="/" className="bid"><i className="fas fa-gavel"></i></Link>
                             </div>
                             <div className="auction-content">
                                 <h4 className="title">
-                                    <a href="product-details.html">Brand New Apartments In Esenyurt, Istanbul</a>
+                                    <Link to="/">Brand New Apartments In Esenyurt, Istanbul</Link>
                                 </h4>
                                 <div className="bid-area">
                                     <div className="bid-amount">
                                         <div className="icon">
-                                            <i className="flaticon-auction"></i>
+                                            <i className="fas fa-gavel"></i>
                                         </div>
                                         <div className="amount-content">
                                             <div className="current">Current Bid</div>
@@ -1001,7 +907,7 @@ const Home = () => {
                                     </div>
                                     <div className="bid-amount">
                                         <div className="icon">
-                                            <i className="flaticon-money"></i>
+                                            <i className="fas fa-dollar-sign"></i>
                                         </div>
                                         <div className="amount-content">
                                             <div className="current">Buy Now</div>
@@ -1010,29 +916,27 @@ const Home = () => {
                                     </div>
                                 </div>
                                 <div className="countdown-area">
-                                    <div className="countdown">
-                                        <div id="bid_counter30"></div>
-                                    </div>
+                                    <div className="countdown">24h</div>
                                     <span className="total-bids">30 Bids</span>
                                 </div>
                                 <div className="text-center">
-                                    <a href="#0" className="custom-button">Submit a bid</a>
+                                    <Link to="/" className="custom-button">Placer mon offre</Link>
                                 </div>
                             </div>
                         </div>
                         <div className="auction-item-4">
                             <div className="auction-thumb">
-                                <a href="product-details.html"><img src="http://188.225.18.145/assets/images/auction/realstate/auction-1.png" alt="realstate"/></a>
-                                <a href="#0" className="bid"><i className="flaticon-auction"></i></a>
+                                <Link to="/"><img src="http://188.225.18.145/assets/images/auction/realstate/auction-1.png" alt="realstate"/></Link>
+                                <Link to="/" className="bid"><i className="fas fa-gavel"></i></Link>
                             </div>
                             <div className="auction-content">
                                 <h4 className="title">
-                                    <a href="product-details.html">Brand New Apartments In Esenyurt, Istanbul</a>
+                                    <Link to="/">Brand New Apartments In Esenyurt, Istanbul</Link>
                                 </h4>
                                 <div className="bid-area">
                                     <div className="bid-amount">
                                         <div className="icon">
-                                            <i className="flaticon-auction"></i>
+                                            <i className="fas fa-gavel"></i>
                                         </div>
                                         <div className="amount-content">
                                             <div className="current">Current Bid</div>
@@ -1041,7 +945,7 @@ const Home = () => {
                                     </div>
                                     <div className="bid-amount">
                                         <div className="icon">
-                                            <i className="flaticon-money"></i>
+                                            <i className="fas fa-dollar-sign"></i>
                                         </div>
                                         <div className="amount-content">
                                             <div className="current">Buy Now</div>
@@ -1050,29 +954,27 @@ const Home = () => {
                                     </div>
                                 </div>
                                 <div className="countdown-area">
-                                    <div className="countdown">
-                                        <div id="bid_counter31"></div>
-                                    </div>
+                                    <div className="countdown">24h</div>
                                     <span className="total-bids">30 Bids</span>
                                 </div>
                                 <div className="text-center">
-                                    <a href="#0" className="custom-button">Submit a bid</a>
+                                    <Link to="/" className="custom-button">Placer mon offre</Link>
                                 </div>
                             </div>
                         </div>
                         <div className="auction-item-4">
                             <div className="auction-thumb">
-                                <a href="product-details.html"><img src="http://188.225.18.145/assets/images/auction/realstate/auction-1.png" alt="realstate"/></a>
-                                <a href="#0" className="bid"><i className="flaticon-auction"></i></a>
+                                <Link to="/"><img src="http://188.225.18.145/assets/images/auction/realstate/auction-1.png" alt="realstate"/></Link>
+                                <Link to="/" className="bid"><i className="fas fa-gavel"></i></Link>
                             </div>
                             <div className="auction-content">
                                 <h4 className="title">
-                                    <a href="product-details.html">Brand New Apartments In Esenyurt, Istanbul</a>
+                                    <Link to="/">Brand New Apartments In Esenyurt, Istanbul</Link>
                                 </h4>
                                 <div className="bid-area">
                                     <div className="bid-amount">
                                         <div className="icon">
-                                            <i className="flaticon-auction"></i>
+                                            <i className="fas fa-gavel"></i>
                                         </div>
                                         <div className="amount-content">
                                             <div className="current">Current Bid</div>
@@ -1081,7 +983,7 @@ const Home = () => {
                                     </div>
                                     <div className="bid-amount">
                                         <div className="icon">
-                                            <i className="flaticon-money"></i>
+                                            <i className="fas fa-dollar-sign"></i>
                                         </div>
                                         <div className="amount-content">
                                             <div className="current">Buy Now</div>
@@ -1090,29 +992,27 @@ const Home = () => {
                                     </div>
                                 </div>
                                 <div className="countdown-area">
-                                    <div className="countdown">
-                                        <div id="bid_counter32"></div>
-                                    </div>
+                                    <div className="countdown">24h</div>
                                     <span className="total-bids">30 Bids</span>
                                 </div>
                                 <div className="text-center">
-                                    <a href="#0" className="custom-button">Submit a bid</a>
+                                    <Link to="/" className="custom-button">Placer mon offre</Link>
                                 </div>
                             </div>
                         </div>
                         <div className="auction-item-4">
                             <div className="auction-thumb">
-                                <a href="product-details.html"><img src="http://188.225.18.145/assets/images/auction/realstate/auction-1.png" alt="realstate"/></a>
-                                <a href="#0" className="bid"><i className="flaticon-auction"></i></a>
+                                <Link to="/"><img src="http://188.225.18.145/assets/images/auction/realstate/auction-1.png" alt="realstate"/></Link>
+                                <Link to="/" className="bid"><i className="fas fa-gavel"></i></Link>
                             </div>
                             <div className="auction-content">
                                 <h4 className="title">
-                                    <a href="product-details.html">Brand New Apartments In Esenyurt, Istanbul</a>
+                                    <Link to="/">Brand New Apartments In Esenyurt, Istanbul</Link>
                                 </h4>
                                 <div className="bid-area">
                                     <div className="bid-amount">
                                         <div className="icon">
-                                            <i className="flaticon-auction"></i>
+                                            <i className="fas fa-gavel"></i>
                                         </div>
                                         <div className="amount-content">
                                             <div className="current">Current Bid</div>
@@ -1121,7 +1021,7 @@ const Home = () => {
                                     </div>
                                     <div className="bid-amount">
                                         <div className="icon">
-                                            <i className="flaticon-money"></i>
+                                            <i className="fas fa-dollar-sign"></i>
                                         </div>
                                         <div className="amount-content">
                                             <div className="current">Buy Now</div>
@@ -1130,29 +1030,27 @@ const Home = () => {
                                     </div>
                                 </div>
                                 <div className="countdown-area">
-                                    <div className="countdown">
-                                        <div id="bid_counter33"></div>
-                                    </div>
+                                    <div className="countdown">24h</div>
                                     <span className="total-bids">30 Bids</span>
                                 </div>
                                 <div className="text-center">
-                                    <a href="#0" className="custom-button">Submit a bid</a>
+                                    <Link to="/" className="custom-button">Placer mon offre</Link>
                                 </div>
                             </div>
                         </div>
                         <div className="auction-item-4">
                             <div className="auction-thumb">
-                                <a href="product-details.html"><img src="http://188.225.18.145/assets/images/auction/realstate/auction-1.png" alt="realstate"/></a>
-                                <a href="#0" className="bid"><i className="flaticon-auction"></i></a>
+                                <Link to="/"><img src="http://188.225.18.145/assets/images/auction/realstate/auction-1.png" alt="realstate"/></Link>
+                                <Link to="/" className="bid"><i className="fas fa-gavel"></i></Link>
                             </div>
                             <div className="auction-content">
                                 <h4 className="title">
-                                    <a href="product-details.html">Brand New Apartments In Esenyurt, Istanbul</a>
+                                    <Link to="/">Brand New Apartments In Esenyurt, Istanbul</Link>
                                 </h4>
                                 <div className="bid-area">
                                     <div className="bid-amount">
                                         <div className="icon">
-                                            <i className="flaticon-auction"></i>
+                                            <i className="fas fa-gavel"></i>
                                         </div>
                                         <div className="amount-content">
                                             <div className="current">Current Bid</div>
@@ -1161,7 +1059,7 @@ const Home = () => {
                                     </div>
                                     <div className="bid-amount">
                                         <div className="icon">
-                                            <i className="flaticon-money"></i>
+                                            <i className="fas fa-dollar-sign"></i>
                                         </div>
                                         <div className="amount-content">
                                             <div className="current">Buy Now</div>
@@ -1170,22 +1068,20 @@ const Home = () => {
                                     </div>
                                 </div>
                                 <div className="countdown-area">
-                                    <div className="countdown">
-                                        <div id="bid_counter34"></div>
-                                    </div>
+                                    <div className="countdown">24h</div>
                                     <span className="total-bids">30 Bids</span>
                                 </div>
                                 <div className="text-center">
-                                    <a href="#0" className="custom-button">Submit a bid</a>
+                                    <Link to="/" className="custom-button">Placer mon offre</Link>
                                 </div>
                             </div>
                         </div>
-                    </div>
-                    <div className="slider-nav real-style ml-auto">
-                        <a href="#0" className="real-prev"><i className="flaticon-left-arrow"></i></a>
+                    </Carousel>
+                    {/* <div className="slider-nav real-style ml-auto">
+                        <Link to="/" className="real-prev"><i className="flaticon-left-arrow"></i></Link>
                         <div className="pagination"></div>
-                        <a href="#0" className="real-next active"><i className="flaticon-right-arrow"></i></a>
-                    </div>
+                        <Link to="/" className="real-next active"><i className="flaticon-right-arrow"></i></Link>
+                    </div> */}
                 </div>
             </section>
             {/* <!--============= Real Estate Section Starts Here =============--> */}
@@ -1203,26 +1099,26 @@ const Home = () => {
                                     </div>
                                     <h2 className="title">Electronics</h2>
                                 </div>
-                                <div className="slider-nav">
-                                    <a href="#0" className="electro-prev"><i className="flaticon-left-arrow"></i></a>
-                                    <a href="#0" className="electro-next active"><i className="flaticon-right-arrow"></i></a>
-                                </div>
+                                {/* <div className="slider-nav">
+                                    <Link to="/" className="electro-prev"><i className="flaticon-left-arrow"></i></Link>
+                                    <Link to="/" className="electro-next active"><i className="flaticon-right-arrow"></i></Link>
+                                </div> */}
                             </div>
-                            <div className="auction-slider-1 owl-carousel owl-theme  mb-30-none">
+                            <Carousel className="auction-slider-1 owl-theme">
                                 <div className="slide-item">
                                     <div className="auction-item-1">
                                         <div className="auction-thumb">
-                                            <a href="product-details.html"><img src="http://188.225.18.145/assets/images/auction/electronics/auction-1.jpg" alt="electronics"/></a>
-                                            <a href="#0" className="rating"><i className="far fa-star"></i></a>
-                                            <a href="#0" className="bid"><i className="flaticon-auction"></i></a>
+                                            <Link to="/"><img src="http://188.225.18.145/assets/images/auction/electronics/auction-1.jpg" alt="electronics"/></Link>
+                                            <Link to="/" className="rating"><i className="far fa-star"></i></Link>
+                                            <Link to="/" className="bid"><i className="fas fa-gavel"></i></Link>
                                         </div>
                                         <div className="auction-content">
                                             <h6 className="title">
-                                                <a href="product-details.html">Magnifying Glasses, Jewelry Loupe odit qui corporis</a>
+                                                <Link to="/">Magnifying Glasses, Jewelry Loupe odit qui corporis</Link>
                                             </h6>
                                             <div className="bid-amount">
                                                 <div className="icon">
-                                                    <i className="flaticon-auction"></i>
+                                                    <i className="fas fa-gavel"></i>
                                                 </div>
                                                 <div className="amount-content">
                                                     <div className="current">Current Bid</div>
@@ -1230,26 +1126,24 @@ const Home = () => {
                                                 </div>
                                             </div>
                                             <div className="countdown-area">
-                                                <div className="countdown">
-                                                    <div id="bid_counter1"></div>
-                                                </div>
+                                                <div className="countdown">24h</div>
                                                 <span className="total-bids">30 Bids</span>
                                             </div>
                                         </div>
                                     </div>
                                     <div className="auction-item-1">
                                         <div className="auction-thumb">
-                                            <a href="product-details.html"><img src="http://188.225.18.145/assets/images/auction/electronics/auction-2.jpg" alt="electronics"/></a>
-                                            <a href="#0" className="rating"><i className="far fa-star"></i></a>
-                                            <a href="#0" className="bid"><i className="flaticon-auction"></i></a>
+                                            <Link to="/"><img src="http://188.225.18.145/assets/images/auction/electronics/auction-2.jpg" alt="electronics"/></Link>
+                                            <Link to="/" className="rating"><i className="far fa-star"></i></Link>
+                                            <Link to="/" className="bid"><i className="fas fa-gavel"></i></Link>
                                         </div>
                                         <div className="auction-content">
                                             <h6 className="title">
-                                                <a href="product-details.html">Surveillance WiFi Exterieur, 1080P Camera</a>
+                                                <Link to="/">Surveillance WiFi Exterieur, 1080P Camera</Link>
                                             </h6>
                                             <div className="bid-amount">
                                                 <div className="icon">
-                                                    <i className="flaticon-auction"></i>
+                                                    <i className="fas fa-gavel"></i>
                                                 </div>
                                                 <div className="amount-content">
                                                     <div className="current">Current Bid</div>
@@ -1257,26 +1151,24 @@ const Home = () => {
                                                 </div>
                                             </div>
                                             <div className="countdown-area">
-                                                <div className="countdown">
-                                                    <div id="bid_counter2"></div>
-                                                </div>
+                                                <div className="countdown">24h</div>
                                                 <span className="total-bids">30 Bids</span>
                                             </div>
                                         </div>
                                     </div>
                                     <div className="auction-item-1">
                                         <div className="auction-thumb">
-                                            <a href="product-details.html"><img src="http://188.225.18.145/assets/images/auction/electronics/auction-3.jpg" alt="electronics"/></a>
-                                            <a href="#0" className="rating"><i className="far fa-star"></i></a>
-                                            <a href="#0" className="bid"><i className="flaticon-auction"></i></a>
+                                            <Link to="/"><img src="http://188.225.18.145/assets/images/auction/electronics/auction-3.jpg" alt="electronics"/></Link>
+                                            <Link to="/" className="rating"><i className="far fa-star"></i></Link>
+                                            <Link to="/" className="bid"><i className="fas fa-gavel"></i></Link>
                                         </div>
                                         <div className="auction-content">
                                             <h6 className="title">
-                                                <a href="product-details.html">WiFi Doorbell Camera for Apartments</a>
+                                                <Link to="/">WiFi Doorbell Camera for Apartments</Link>
                                             </h6>
                                             <div className="bid-amount">
                                                 <div className="icon">
-                                                    <i className="flaticon-auction"></i>
+                                                    <i className="fas fa-gavel"></i>
                                                 </div>
                                                 <div className="amount-content">
                                                     <div className="current">Current Bid</div>
@@ -1284,26 +1176,24 @@ const Home = () => {
                                                 </div>
                                             </div>
                                             <div className="countdown-area">
-                                                <div className="countdown">
-                                                    <div id="bid_counter3"></div>
-                                                </div>
+                                                <div className="countdown">24h</div>
                                                 <span className="total-bids">30 Bids</span>
                                             </div>
                                         </div>
                                     </div>
                                     <div className="auction-item-1">
                                         <div className="auction-thumb">
-                                            <a href="product-details.html"><img src="http://188.225.18.145/assets/images/auction/electronics/auction-4.jpg" alt="electronics"/></a>
-                                            <a href="#0" className="rating"><i className="far fa-star"></i></a>
-                                            <a href="#0" className="bid"><i className="flaticon-auction"></i></a>
+                                            <Link to="/"><img src="http://188.225.18.145/assets/images/auction/electronics/auction-4.jpg" alt="electronics"/></Link>
+                                            <Link to="/" className="rating"><i className="far fa-star"></i></Link>
+                                            <Link to="/" className="bid"><i className="fas fa-gavel"></i></Link>
                                         </div>
                                         <div className="auction-content">
                                             <h6 className="title">
-                                                <a href="product-details.html">GPD Pocket 2 Ultrabook 7" inch</a>
+                                                <Link to="/">GPD Pocket 2 Ultrabook 7" inch</Link>
                                             </h6>
                                             <div className="bid-amount">
                                                 <div className="icon">
-                                                    <i className="flaticon-auction"></i>
+                                                    <i className="fas fa-gavel"></i>
                                                 </div>
                                                 <div className="amount-content">
                                                     <div className="current">Current Bid</div>
@@ -1311,9 +1201,7 @@ const Home = () => {
                                                 </div>
                                             </div>
                                             <div className="countdown-area">
-                                                <div className="countdown">
-                                                    <div id="bid_counter4"></div>
-                                                </div>
+                                                <div className="countdown">24h</div>
                                                 <span className="total-bids">30 Bids</span>
                                             </div>
                                         </div>
@@ -1322,17 +1210,17 @@ const Home = () => {
                                 <div className="slide-item">
                                     <div className="auction-item-1">
                                         <div className="auction-thumb">
-                                            <a href="product-details.html"><img src="http://188.225.18.145/assets/images/auction/electronics/auction-1.jpg" alt="electronics"/></a>
-                                            <a href="#0" className="rating"><i className="far fa-star"></i></a>
-                                            <a href="#0" className="bid"><i className="flaticon-auction"></i></a>
+                                            <Link to="/"><img src="http://188.225.18.145/assets/images/auction/electronics/auction-1.jpg" alt="electronics"/></Link>
+                                            <Link to="/" className="rating"><i className="far fa-star"></i></Link>
+                                            <Link to="/" className="bid"><i className="fas fa-gavel"></i></Link>
                                         </div>
                                         <div className="auction-content">
                                             <h6 className="title">
-                                                <a href="product-details.html">Magnifying Glasses, Jewelry Loupe odit qui corporis</a>
+                                                <Link to="/">Magnifying Glasses, Jewelry Loupe odit qui corporis</Link>
                                             </h6>
                                             <div className="bid-amount">
                                                 <div className="icon">
-                                                    <i className="flaticon-auction"></i>
+                                                    <i className="fas fa-gavel"></i>
                                                 </div>
                                                 <div className="amount-content">
                                                     <div className="current">Current Bid</div>
@@ -1340,26 +1228,24 @@ const Home = () => {
                                                 </div>
                                             </div>
                                             <div className="countdown-area">
-                                                <div className="countdown">
-                                                    <div id="bid_counter5"></div>
-                                                </div>
+                                                <div className="countdown">24h</div>
                                                 <span className="total-bids">30 Bids</span>
                                             </div>
                                         </div>
                                     </div>
                                     <div className="auction-item-1">
                                         <div className="auction-thumb">
-                                            <a href="product-details.html"><img src="http://188.225.18.145/assets/images/auction/electronics/auction-2.jpg" alt="electronics"/></a>
-                                            <a href="#0" className="rating"><i className="far fa-star"></i></a>
-                                            <a href="#0" className="bid"><i className="flaticon-auction"></i></a>
+                                            <Link to="/"><img src="http://188.225.18.145/assets/images/auction/electronics/auction-2.jpg" alt="electronics"/></Link>
+                                            <Link to="/" className="rating"><i className="far fa-star"></i></Link>
+                                            <Link to="/" className="bid"><i className="fas fa-gavel"></i></Link>
                                         </div>
                                         <div className="auction-content">
                                             <h6 className="title">
-                                                <a href="product-details.html">Surveillance WiFi Exterieur, 1080P Camera</a>
+                                                <Link to="/">Surveillance WiFi Exterieur, 1080P Camera</Link>
                                             </h6>
                                             <div className="bid-amount">
                                                 <div className="icon">
-                                                    <i className="flaticon-auction"></i>
+                                                    <i className="fas fa-gavel"></i>
                                                 </div>
                                                 <div className="amount-content">
                                                     <div className="current">Current Bid</div>
@@ -1367,26 +1253,24 @@ const Home = () => {
                                                 </div>
                                             </div>
                                             <div className="countdown-area">
-                                                <div className="countdown">
-                                                    <div id="bid_counter6"></div>
-                                                </div>
+                                                <div className="countdown">24h</div>
                                                 <span className="total-bids">30 Bids</span>
                                             </div>
                                         </div>
                                     </div>
                                     <div className="auction-item-1">
                                         <div className="auction-thumb">
-                                            <a href="product-details.html"><img src="http://188.225.18.145/assets/images/auction/electronics/auction-3.jpg" alt="electronics"/></a>
-                                            <a href="#0" className="rating"><i className="far fa-star"></i></a>
-                                            <a href="#0" className="bid"><i className="flaticon-auction"></i></a>
+                                            <Link to="/"><img src="http://188.225.18.145/assets/images/auction/electronics/auction-3.jpg" alt="electronics"/></Link>
+                                            <Link to="/" className="rating"><i className="far fa-star"></i></Link>
+                                            <Link to="/" className="bid"><i className="fas fa-gavel"></i></Link>
                                         </div>
                                         <div className="auction-content">
                                             <h6 className="title">
-                                                <a href="product-details.html">WiFi Doorbell Camera for Apartments</a>
+                                                <Link to="/">WiFi Doorbell Camera for Apartments</Link>
                                             </h6>
                                             <div className="bid-amount">
                                                 <div className="icon">
-                                                    <i className="flaticon-auction"></i>
+                                                    <i className="fas fa-gavel"></i>
                                                 </div>
                                                 <div className="amount-content">
                                                     <div className="current">Current Bid</div>
@@ -1394,26 +1278,24 @@ const Home = () => {
                                                 </div>
                                             </div>
                                             <div className="countdown-area">
-                                                <div className="countdown">
-                                                    <div id="bid_counter7"></div>
-                                                </div>
+                                                <div className="countdown">24h</div>
                                                 <span className="total-bids">30 Bids</span>
                                             </div>
                                         </div>
                                     </div>
                                     <div className="auction-item-1">
                                         <div className="auction-thumb">
-                                            <a href="product-details.html"><img src="http://188.225.18.145/assets/images/auction/electronics/auction-4.jpg" alt="electronics"/></a>
-                                            <a href="#0" className="rating"><i className="far fa-star"></i></a>
-                                            <a href="#0" className="bid"><i className="flaticon-auction"></i></a>
+                                            <Link to="/"><img src="http://188.225.18.145/assets/images/auction/electronics/auction-4.jpg" alt="electronics"/></Link>
+                                            <Link to="/" className="rating"><i className="far fa-star"></i></Link>
+                                            <Link to="/" className="bid"><i className="fas fa-gavel"></i></Link>
                                         </div>
                                         <div className="auction-content">
                                             <h6 className="title">
-                                                <a href="product-details.html">GPD Pocket 2 Ultrabook 7" inch</a>
+                                                <Link to="/">GPD Pocket 2 Ultrabook 7" inch</Link>
                                             </h6>
                                             <div className="bid-amount">
                                                 <div className="icon">
-                                                    <i className="flaticon-auction"></i>
+                                                    <i className="fas fa-gavel"></i>
                                                 </div>
                                                 <div className="amount-content">
                                                     <div className="current">Current Bid</div>
@@ -1421,15 +1303,13 @@ const Home = () => {
                                                 </div>
                                             </div>
                                             <div className="countdown-area">
-                                                <div className="countdown">
-                                                    <div id="bid_counter8"></div>
-                                                </div>
+                                                <div className="countdown">24h</div>
                                                 <span className="total-bids">30 Bids</span>
                                             </div>
                                         </div>
                                     </div>
                                 </div>
-                            </div>
+                            </Carousel>
                         </div>
                         <div className="col-xl-6 col-lg-8 mb-50">
                             <div className="section-header-2">
@@ -1439,26 +1319,26 @@ const Home = () => {
                                     </div>
                                     <h2 className="title">Art</h2>
                                 </div>
-                                <div className="slider-nav">
-                                    <a href="#0" className="art-prev"><i className="flaticon-left-arrow"></i></a>
-                                    <a href="#0" className="art-next active"><i className="flaticon-right-arrow"></i></a>
-                                </div>
+                                {/* <div className="slider-nav">
+                                    <Link to="/" className="art-prev"><i className="flaticon-left-arrow"></i></Link>
+                                    <Link to="/" className="art-next active"><i className="flaticon-right-arrow"></i></Link>
+                                </div> */}
                             </div>
-                            <div className="auction-slider-2 owl-carousel owl-theme mb-30-none">
+                            <Carousel className="auction-slider-2 owl-">
                                 <div className="slide-item">
                                     <div className="auction-item-1">
                                         <div className="auction-thumb">
-                                            <a href="product-details.html"><img src="http://188.225.18.145/assets/images/auction/art/auction-1.jpg" alt="art"/></a>
-                                            <a href="#0" className="rating"><i className="far fa-star"></i></a>
-                                            <a href="#0" className="bid"><i className="flaticon-auction"></i></a>
+                                            <Link to="/"><img src="http://188.225.18.145/assets/images/auction/art/auction-1.jpg" alt="art"/></Link>
+                                            <Link to="/" className="rating"><i className="far fa-star"></i></Link>
+                                            <Link to="/" className="bid"><i className="fas fa-gavel"></i></Link>
                                         </div>
                                         <div className="auction-content">
                                             <h6 className="title">
-                                                <a href="product-details.html">Magnifying Glasses, Jewelry Loupe odit qui corporis</a>
+                                                <Link to="/">Magnifying Glasses, Jewelry Loupe odit qui corporis</Link>
                                             </h6>
                                             <div className="bid-amount">
                                                 <div className="icon">
-                                                    <i className="flaticon-auction"></i>
+                                                    <i className="fas fa-gavel"></i>
                                                 </div>
                                                 <div className="amount-content">
                                                     <div className="current">Current Bid</div>
@@ -1466,26 +1346,24 @@ const Home = () => {
                                                 </div>
                                             </div>
                                             <div className="countdown-area">
-                                                <div className="countdown">
-                                                    <div id="bid_counter9"></div>
-                                                </div>
+                                                <div className="countdown">24h</div>
                                                 <span className="total-bids">30 Bids</span>
                                             </div>
                                         </div>
                                     </div>
                                     <div className="auction-item-1">
                                         <div className="auction-thumb">
-                                            <a href="product-details.html"><img src="http://188.225.18.145/assets/images/auction/art/auction-2.jpg" alt="art"/></a>
-                                            <a href="#0" className="rating"><i className="far fa-star"></i></a>
-                                            <a href="#0" className="bid"><i className="flaticon-auction"></i></a>
+                                            <Link to="/"><img src="http://188.225.18.145/assets/images/auction/art/auction-2.jpg" alt="art"/></Link>
+                                            <Link to="/" className="rating"><i className="far fa-star"></i></Link>
+                                            <Link to="/" className="bid"><i className="fas fa-gavel"></i></Link>
                                         </div>
                                         <div className="auction-content">
                                             <h6 className="title">
-                                                <a href="product-details.html">Surveillance WiFi Exterieur, 1080P Camera</a>
+                                                <Link to="/">Surveillance WiFi Exterieur, 1080P Camera</Link>
                                             </h6>
                                             <div className="bid-amount">
                                                 <div className="icon">
-                                                    <i className="flaticon-auction"></i>
+                                                    <i className="fas fa-gavel"></i>
                                                 </div>
                                                 <div className="amount-content">
                                                     <div className="current">Current Bid</div>
@@ -1493,26 +1371,24 @@ const Home = () => {
                                                 </div>
                                             </div>
                                             <div className="countdown-area">
-                                                <div className="countdown">
-                                                    <div id="bid_counter10"></div>
-                                                </div>
+                                                <div className="countdown">24h</div>
                                                 <span className="total-bids">30 Bids</span>
                                             </div>
                                         </div>
                                     </div>
                                     <div className="auction-item-1">
                                         <div className="auction-thumb">
-                                            <a href="product-details.html"><img src="http://188.225.18.145/assets/images/auction/art/auction-3.jpg" alt="art"/></a>
-                                            <a href="#0" className="rating"><i className="far fa-star"></i></a>
-                                            <a href="#0" className="bid"><i className="flaticon-auction"></i></a>
+                                            <Link to="/"><img src="http://188.225.18.145/assets/images/auction/art/auction-3.jpg" alt="art"/></Link>
+                                            <Link to="/" className="rating"><i className="far fa-star"></i></Link>
+                                            <Link to="/" className="bid"><i className="fas fa-gavel"></i></Link>
                                         </div>
                                         <div className="auction-content">
                                             <h6 className="title">
-                                                <a href="product-details.html">WiFi Doorbell Camera for Apartments</a>
+                                                <Link to="/">WiFi Doorbell Camera for Apartments</Link>
                                             </h6>
                                             <div className="bid-amount">
                                                 <div className="icon">
-                                                    <i className="flaticon-auction"></i>
+                                                    <i className="fas fa-gavel"></i>
                                                 </div>
                                                 <div className="amount-content">
                                                     <div className="current">Current Bid</div>
@@ -1520,26 +1396,24 @@ const Home = () => {
                                                 </div>
                                             </div>
                                             <div className="countdown-area">
-                                                <div className="countdown">
-                                                    <div id="bid_counter11"></div>
-                                                </div>
+                                                <div className="countdown">24h</div>
                                                 <span className="total-bids">30 Bids</span>
                                             </div>
                                         </div>
                                     </div>
                                     <div className="auction-item-1">
                                         <div className="auction-thumb">
-                                            <a href="product-details.html"><img src="http://188.225.18.145/assets/images/auction/art/auction-4.jpg" alt="art"/></a>
-                                            <a href="#0" className="rating"><i className="far fa-star"></i></a>
-                                            <a href="#0" className="bid"><i className="flaticon-auction"></i></a>
+                                            <Link to="/"><img src="http://188.225.18.145/assets/images/auction/art/auction-4.jpg" alt="art"/></Link>
+                                            <Link to="/" className="rating"><i className="far fa-star"></i></Link>
+                                            <Link to="/" className="bid"><i className="fas fa-gavel"></i></Link>
                                         </div>
                                         <div className="auction-content">
                                             <h6 className="title">
-                                                <a href="product-details.html">GPD Pocket 2 Ultrabook 7" inch</a>
+                                                <Link to="/">GPD Pocket 2 Ultrabook 7" inch</Link>
                                             </h6>
                                             <div className="bid-amount">
                                                 <div className="icon">
-                                                    <i className="flaticon-auction"></i>
+                                                    <i className="fas fa-gavel"></i>
                                                 </div>
                                                 <div className="amount-content">
                                                     <div className="current">Current Bid</div>
@@ -1547,9 +1421,7 @@ const Home = () => {
                                                 </div>
                                             </div>
                                             <div className="countdown-area">
-                                                <div className="countdown">
-                                                    <div id="bid_counter12"></div>
-                                                </div>
+                                                <div className="countdown">24h</div>
                                                 <span className="total-bids">30 Bids</span>
                                             </div>
                                         </div>
@@ -1558,17 +1430,17 @@ const Home = () => {
                                 <div className="slide-item">
                                     <div className="auction-item-1">
                                         <div className="auction-thumb">
-                                            <a href="product-details.html"><img src="http://188.225.18.145/assets/images/auction/art/auction-1.jpg" alt="art"/></a>
-                                            <a href="#0" className="rating"><i className="far fa-star"></i></a>
-                                            <a href="#0" className="bid"><i className="flaticon-auction"></i></a>
+                                            <Link to="/"><img src="http://188.225.18.145/assets/images/auction/art/auction-1.jpg" alt="art"/></Link>
+                                            <Link to="/" className="rating"><i className="far fa-star"></i></Link>
+                                            <Link to="/" className="bid"><i className="fas fa-gavel"></i></Link>
                                         </div>
                                         <div className="auction-content">
                                             <h6 className="title">
-                                                <a href="product-details.html">Magnifying Glasses, Jewelry Loupe odit qui corporis</a>
+                                                <Link to="/">Magnifying Glasses, Jewelry Loupe odit qui corporis</Link>
                                             </h6>
                                             <div className="bid-amount">
                                                 <div className="icon">
-                                                    <i className="flaticon-auction"></i>
+                                                    <i className="fas fa-gavel"></i>
                                                 </div>
                                                 <div className="amount-content">
                                                     <div className="current">Current Bid</div>
@@ -1576,26 +1448,24 @@ const Home = () => {
                                                 </div>
                                             </div>
                                             <div className="countdown-area">
-                                                <div className="countdown">
-                                                    <div id="bid_counter13"></div>
-                                                </div>
+                                                <div className="countdown">24h</div>
                                                 <span className="total-bids">30 Bids</span>
                                             </div>
                                         </div>
                                     </div>
                                     <div className="auction-item-1">
                                         <div className="auction-thumb">
-                                            <a href="product-details.html"><img src="http://188.225.18.145/assets/images/auction/art/auction-2.jpg" alt="art"/></a>
-                                            <a href="#0" className="rating"><i className="far fa-star"></i></a>
-                                            <a href="#0" className="bid"><i className="flaticon-auction"></i></a>
+                                            <Link to="/"><img src="http://188.225.18.145/assets/images/auction/art/auction-2.jpg" alt="art"/></Link>
+                                            <Link to="/" className="rating"><i className="far fa-star"></i></Link>
+                                            <Link to="/" className="bid"><i className="fas fa-gavel"></i></Link>
                                         </div>
                                         <div className="auction-content">
                                             <h6 className="title">
-                                                <a href="product-details.html">Surveillance WiFi Exterieur, 1080P Camera</a>
+                                                <Link to="/">Surveillance WiFi Exterieur, 1080P Camera</Link>
                                             </h6>
                                             <div className="bid-amount">
                                                 <div className="icon">
-                                                    <i className="flaticon-auction"></i>
+                                                    <i className="fas fa-gavel"></i>
                                                 </div>
                                                 <div className="amount-content">
                                                     <div className="current">Current Bid</div>
@@ -1603,26 +1473,24 @@ const Home = () => {
                                                 </div>
                                             </div>
                                             <div className="countdown-area">
-                                                <div className="countdown">
-                                                    <div id="bid_counter14"></div>
-                                                </div>
+                                                <div className="countdown">24h</div>
                                                 <span className="total-bids">30 Bids</span>
                                             </div>
                                         </div>
                                     </div>
                                     <div className="auction-item-1">
                                         <div className="auction-thumb">
-                                            <a href="product-details.html"><img src="http://188.225.18.145/assets/images/auction/art/auction-3.jpg" alt="art"/></a>
-                                            <a href="#0" className="rating"><i className="far fa-star"></i></a>
-                                            <a href="#0" className="bid"><i className="flaticon-auction"></i></a>
+                                            <Link to="/"><img src="http://188.225.18.145/assets/images/auction/art/auction-3.jpg" alt="art"/></Link>
+                                            <Link to="/" className="rating"><i className="far fa-star"></i></Link>
+                                            <Link to="/" className="bid"><i className="fas fa-gavel"></i></Link>
                                         </div>
                                         <div className="auction-content">
                                             <h6 className="title">
-                                                <a href="product-details.html">WiFi Doorbell Camera for Apartments</a>
+                                                <Link to="/">WiFi Doorbell Camera for Apartments</Link>
                                             </h6>
                                             <div className="bid-amount">
                                                 <div className="icon">
-                                                    <i className="flaticon-auction"></i>
+                                                    <i className="fas fa-gavel"></i>
                                                 </div>
                                                 <div className="amount-content">
                                                     <div className="current">Current Bid</div>
@@ -1630,26 +1498,24 @@ const Home = () => {
                                                 </div>
                                             </div>
                                             <div className="countdown-area">
-                                                <div className="countdown">
-                                                    <div id="bid_counter15"></div>
-                                                </div>
+                                                <div className="countdown">24h</div>
                                                 <span className="total-bids">30 Bids</span>
                                             </div>
                                         </div>
                                     </div>
                                     <div className="auction-item-1">
                                         <div className="auction-thumb">
-                                            <a href="product-details.html"><img src="http://188.225.18.145/assets/images/auction/art/auction-4.jpg" alt="art"/></a>
-                                            <a href="#0" className="rating"><i className="far fa-star"></i></a>
-                                            <a href="#0" className="bid"><i className="flaticon-auction"></i></a>
+                                            <Link to="/"><img src="http://188.225.18.145/assets/images/auction/art/auction-4.jpg" alt="art"/></Link>
+                                            <Link to="/" className="rating"><i className="far fa-star"></i></Link>
+                                            <Link to="/" className="bid"><i className="fas fa-gavel"></i></Link>
                                         </div>
                                         <div className="auction-content">
                                             <h6 className="title">
-                                                <a href="product-details.html">GPD Pocket 2 Ultrabook 7" inch</a>
+                                                <Link to="/">GPD Pocket 2 Ultrabook 7" inch</Link>
                                             </h6>
                                             <div className="bid-amount">
                                                 <div className="icon">
-                                                    <i className="flaticon-auction"></i>
+                                                    <i className="fas fa-gavel"></i>
                                                 </div>
                                                 <div className="amount-content">
                                                     <div className="current">Current Bid</div>
@@ -1657,15 +1523,13 @@ const Home = () => {
                                                 </div>
                                             </div>
                                             <div className="countdown-area">
-                                                <div className="countdown">
-                                                    <div id="bid_counter16"></div>
-                                                </div>
+                                                <div className="countdown">24h</div>
                                                 <span className="total-bids">30 Bids</span>
                                             </div>
                                         </div>
                                     </div>
                                 </div>
-                            </div>
+                            </Carousel>
                         </div>
                     </div>
                 </div>
@@ -1737,12 +1601,12 @@ const Home = () => {
                                 </div>
                                 <div className="client-author">
                                     <div className="thumb">
-                                        <a href="#0">
+                                        <Link to="/">
                                             <img src="http://188.225.18.145/assets/images/client/client01.png" alt="client"/>
-                                        </a>
+                                        </Link>
                                     </div>
                                     <div className="content">
-                                        <h6 className="title"><a href="#0">Alexis Moore</a></h6>
+                                        <h6 className="title"><Link to="/">Alexis Moore</Link></h6>
                                         <div className="ratings">
                                             <span><i className="fas fa-star"></i></span>
                                             <span><i className="fas fa-star"></i></span>
@@ -1759,12 +1623,12 @@ const Home = () => {
                                 </div>
                                 <div className="client-author">
                                     <div className="thumb">
-                                        <a href="#0">
+                                        <Link to="/">
                                             <img src="http://188.225.18.145/assets/images/client/client02.png" alt="client"/>
-                                        </a>
+                                        </Link>
                                     </div>
                                     <div className="content">
-                                        <h6 className="title"><a href="#0">Darin Griffin</a></h6>
+                                        <h6 className="title"><Link to="/">Darin Griffin</Link></h6>
                                         <div className="ratings">
                                             <span><i className="fas fa-star"></i></span>
                                             <span><i className="fas fa-star"></i></span>
@@ -1781,12 +1645,12 @@ const Home = () => {
                                 </div>
                                 <div className="client-author">
                                     <div className="thumb">
-                                        <a href="#0">
+                                        <Link to="/">
                                             <img src="http://188.225.18.145/assets/images/client/client03.png" alt="client"/>
-                                        </a>
+                                        </Link>
                                     </div>
                                     <div className="content">
-                                        <h6 className="title"><a href="#0">Tom Powell</a></h6>
+                                        <h6 className="title"><Link to="/">Tom Powell</Link></h6>
                                         <div className="ratings">
                                             <span><i className="fas fa-star"></i></span>
                                             <span><i className="fas fa-star"></i></span>

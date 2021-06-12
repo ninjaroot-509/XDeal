@@ -1,15 +1,5 @@
 import React, { useState, useEffect } from 'react'
 import { getToken, getUser, removeUserSession } from '../Common/Auth/Sessions';
-import { 
-    Facebook, 
-    Twitter, 
-    Instagram, 
-    Search, 
-    Menu, 
-    // AccountCircle, 
-    // ExitToApp, 
-    // DoubleArrow
-} from '@material-ui/icons';
 import { Link } from 'react-router-dom'
 import request from '../Common/HttpRequests'
 import Toggle from '../../themes/Toggle'
@@ -19,7 +9,10 @@ import { ArrowUpward } from '@material-ui/icons';
 const Navbar = ({theme, toggleTheme}) => {
     const [categoryList, setCategoryList] = useState([])
     const [wallet, setWallet] = useState([])
-    const [scroll, setScroll] = useState(false)
+    const [scroll, setScroll] = useState('')
+    const [menu, setMenu] = useState('')
+    const [search, setSearch] = useState('')
+    const [basket, setBasket] = useState('')
     const [temp, setTemp] = useState(0)
 
     useEffect(()=>{
@@ -49,22 +42,35 @@ const Navbar = ({theme, toggleTheme}) => {
     
     const handleScroll = () => {
         if (window.scrollY > 65) {
-            setScroll(true)
+            setScroll('active')
         } else {
-            setScroll(false)
+            setScroll('')
         }
     };
-    let scrollStyle
-    scrollStyle = scroll === true? 
-    scrollStyle = {
-        position: 'fixed',
-        width: '-webkit-fill-available'
-    } 
-    : 
-    scrollStyle = {
-        width: '-webkit-fill-available'
-    }
 
+    const handleMenu = () => {
+        if (menu === 'active') {
+            setMenu('')
+        } else {
+            setMenu('active')
+        }
+    };
+
+    const toggleSearch = () => {
+        if (search === 'active') {
+            setSearch('')
+        } else {
+            setSearch('active')
+        }
+    };
+
+    const toggleBasket = () => {
+        if (basket === 'active') {
+            setBasket('')
+        } else {
+            setBasket('active')
+        }
+    };
 
     return (
         <>
@@ -73,8 +79,8 @@ const Navbar = ({theme, toggleTheme}) => {
                     <div className="loader-inner"></div>
                 </div>
             </div> */}
-        {/* <a href="#0" className="scrollToTop"><i className="fas fa-angle-up"></i></a>
-        <div className="overlay"></div> */}
+        <Link to="/" className="scrollToTop"><i className="fas fa-angle-up"></i></Link>
+        <div className={`overlay ${menu}`}></div>
     {/* <!--============= ScrollToTop Section Ends Here =============--> */}
 
 
@@ -85,137 +91,133 @@ const Navbar = ({theme, toggleTheme}) => {
                         <div className="header-top-wrapper">
                             <ul className="customer-support">
                                 <li>
-                                    <a href="#0" className="mr-3"><i className="fas fa-phone-alt"></i><span className="ml-2 d-none d-sm-inline-block">Customer Support</span></a>
+                                    <Link to="/" className="mr-3"><i className="fas fa-phone-alt"></i><span className="ml-2 d-none d-sm-inline-block">Customer Support</span></Link>
                                 </li>
                                 <li>
-                                    <i className="fas fa-globe"></i>
-                                    <select name="language" className="select-bar">
-                                        <option value="en">En</option>
-                                        <option value="fr">Fr</option>
-                                    </select>
+                                    <i className="fas fa-wallet"></i> <span className="wallet">{Math.round(wallet.montant)} {wallet.montant > 1? 'Gourdes' : 'Gourde'}</span>
                                 </li>
                             </ul>
                             <ul className="cart-button-area">
                                 <li>
-                                    <a href="#0" className="cart-button"><i className="flaticon-shopping-basket"></i><span className="amount">08</span></a>
+                                    <button onClick={toggleBasket} className="cart-button"><i className="fas fa-shopping-basket"></i><span className="amount">08</span></button>
                                 </li>
                                 <li>
-                                    <a href="sign-in.html" className="user-button"><i className="flaticon-user"></i></a>
+                                    <Link to="sign-in.html" className="user-button"><i className="fas fa-user"></i></Link>
                                 </li>
                             </ul>
                         </div>
                     </div>
                 </div>
-                <div className="header-bottom">
+                <div className={`header-bottom ${scroll}`}>
                     <div className="container">
                         <div className="header-wrapper">
                             <div className="logo">
-                                <a href="index.html">
+                                <Link to="/">
                                     {/* <!-- <img src="http://188.225.18.145/assets/images/logo/logo.png" alt="logo"> --> */}
                                     <span style={{fontSize: 25, fontWeight: 'bold', color: 'white',}}>XDeal</span>
-                                </a>
+                                </Link>
                             </div>
-                            <ul className="menu ml-auto">
+                            <ul className={`menu ml-auto ${menu}`}>
                                 <li>
-                                    <a href="#0">Home</a>
+                                    <Link to="/">Home</Link>
                                     <ul className="submenu">
                                         <li>
-                                            <a href="index.html">Home Page One</a>
+                                            <Link to="/">Home Page One</Link>
                                         </li>
                                         <li>
-                                            <a href="index-2.html">Home Page Two</a>
+                                            <Link to="index-2.html">Home Page Two</Link>
                                         </li>
                                         <li>
-                                            <a href="index-3.html">Home Page Three</a>
+                                            <Link to="index-3.html">Home Page Three</Link>
                                         </li>
                                         <li>
-                                            <a href="index-4.html">Home Page Four</a>
+                                            <Link to="index-4.html">Home Page Four</Link>
                                         </li>
                                         <li>
-                                            <a href="index-5.html">Home Page Five</a>
+                                            <Link to="index-5.html">Home Page Five</Link>
                                         </li>
                                     </ul>
                                 </li>
                                 <li>
-                                    <a href="product.html">Enchères</a>
+                                    <Link to="product.html">Enchères</Link>
                                 </li>
                                 <li>
-                                    <a href="#0">Pages</a>
+                                    <Link to="/">Pages</Link>
                                     <ul className="submenu">
                                         <li>
-                                            <a href="#0">Produit</a>
+                                            <Link to="/">Produit</Link>
                                             <ul className="submenu">
                                                 <li>
-                                                    <a href="product.html">Product Page 1</a>
+                                                    <Link to="product.html">Product Page 1</Link>
                                                 </li>
                                                 <li>
-                                                    <a href="product-2.html">Product Page 2</a>
+                                                    <Link to="product-2.html">Product Page 2</Link>
                                                 </li>
                                                 <li>
-                                                    <a href="product-details.html">Product Details</a>
+                                                    <Link to="product-details.html">Product Details</Link>
                                                 </li>
                                             </ul>
                                         </li>
                                         <li>
-                                            <a href="#0">Profil</a>
+                                            <Link to="/">Profil</Link>
                                             <ul className="submenu">
                                                 <li>
-                                                    <a href="sign-up.html">Sign Up</a>
+                                                    <Link to="sign-up.html">Sign Up</Link>
                                                 </li>
                                                 <li>
-                                                    <a href="sign-in.html">Sign In</a>
+                                                    <Link to="sign-in.html">Sign In</Link>
                                                 </li>
                                             </ul>
                                         </li>
                                         <li>
-                                            <a href="#0">Console</a>
+                                            <Link to="/">Console</Link>
                                             <ul className="submenu">
                                                 <li>
-                                                    <a href="dashboard.html">Dashboard</a>
+                                                    <Link to="dashboard.html">Dashboard</Link>
                                                 </li>
                                                 <li>
-                                                    <a href="profile.html">Personal Profile</a>
+                                                    <Link to="profile.html">Personal Profile</Link>
                                                 </li>
                                                 <li>
-                                                    <a href="my-bid.html">My Bids</a>
+                                                    <Link to="my-bid.html">My Bids</Link>
                                                 </li>
                                                 <li>
-                                                    <a href="winning-bids.html">Winning Bids</a>
+                                                    <Link to="winning-bids.html">Winning Bids</Link>
                                                 </li>
                                                 <li>
-                                                    <a href="notifications.html">My Alert</a>
+                                                    <Link to="notifications.html">My Alert</Link>
                                                 </li>
                                                 <li>
-                                                    <a href="my-favorites.html">My Favorites</a>
+                                                    <Link to="my-favorites.html">My Favorites</Link>
                                                 </li>
                                                 <li>
-                                                    <a href="referral.html">Referrals</a>
+                                                    <Link to="referral.html">Referrals</Link>
                                                 </li>
                                             </ul>
                                         </li>
                                         <li>
-                                            <a href="about.html">À propos de nous</a>
+                                            <Link to="about.html">À propos de nous</Link>
                                         </li>
                                         <li>
-                                            <a href="faqs.html">Faqs</a>
+                                            <Link to="faqs.html">Faqs</Link>
                                         </li>
                                         <li>
-                                            <a href="error.html">404 Error</a>
+                                            <Link to="error.html">404 Error</Link>
                                         </li>
                                     </ul>
                                 </li>
                                 <li>
-                                    <a href="contact.html">Contacts</a>
+                                    <Link to="contact.html">Contacts</Link>
                                 </li>
                             </ul>
-                            <form className="search-form">
+                            <form className={`search-form ${search}`}>
                                 <input type="text" placeholder="Search for brand, model...."/>
                                 <button type="submit"><i className="fas fa-search"></i></button>
                             </form>
                             <div className="search-bar d-md-none">
-                                <a href="#0"><i className="fas fa-search"></i></a>
+                                <button type="button" style={{color: 'white'}} onClick={toggleSearch}><i className="fas fa-search"></i></button>
                             </div>
-                            <div className="header-bar d-lg-none">
+                            <div className={`header-bar d-lg-none ${menu}`} onClick={handleMenu}>
                                 <span></span>
                                 <span></span>
                                 <span></span>
@@ -224,6 +226,75 @@ const Navbar = ({theme, toggleTheme}) => {
                     </div>
                 </div>
             </header>
+            {/* <!--============= Cart Section Starts Here =============--> */}
+            <div className={`cart-sidebar-area ${basket}`}>
+                <div className="top-content">
+                    <Link to="/">
+                        {/* <!-- <img src="http://188.225.18.145/assets/images/logo/logo.png" alt="logo"> --> */}
+                        <span style={{fontSize: 35, fontWeight: 'bold', color: 'white',}}>XDeal</span>
+                    </Link>
+                    <span className="side-sidebar-close-btn" onClick={toggleBasket}><i className="fas fa-times"></i></span>
+                </div>
+                <div className="bottom-content">
+                    <div className="cart-products">
+                        <h4 className="title">Panier</h4>
+                        <div className="single-product-item">
+                            <div className="thumb">
+                                <Link to="/"><img src="http://188.225.18.145/assets/images/shop/shop01.jpg" alt="shop"/></Link>
+                            </div>
+                            <div className="content">
+                                <h4 className="title"><Link to="/">Color Pencil</Link></h4>
+                                <div className="price"><span className="pprice">$80.00</span> <del className="dprice">$120.00</del></div>
+                                <Link to="#" className="remove-cart">Effacer</Link>
+                            </div>
+                        </div>
+                        <div className="single-product-item">
+                            <div className="thumb">
+                                <Link to="/"><img src="http://188.225.18.145/assets/images/shop/shop02.jpg" alt="shop"/></Link>
+                            </div>
+                            <div className="content">
+                                <h4 className="title"><Link to="/">Water Pot</Link></h4>
+                                <div className="price"><span className="pprice">$80.00</span> <del className="dprice">$120.00</del></div>
+                                <Link to="#" className="remove-cart">Effacer</Link>
+                            </div>
+                        </div>
+                        <div className="single-product-item">
+                            <div className="thumb">
+                                <Link to="/"><img src="http://188.225.18.145/assets/images/shop/shop03.jpg" alt="shop"/></Link>
+                            </div>
+                            <div className="content">
+                                <h4 className="title"><Link to="/">Art Paper</Link></h4>
+                                <div className="price"><span className="pprice">$80.00</span> <del className="dprice">$120.00</del></div>
+                                <Link to="#" className="remove-cart">Effacer</Link>
+                            </div>
+                        </div>
+                        <div className="single-product-item">
+                            <div className="thumb">
+                                <Link to="/"><img src="http://188.225.18.145/assets/images/shop/shop04.jpg" alt="shop"/></Link>
+                            </div>
+                            <div className="content">
+                                <h4 className="title"><Link to="/">Stop Watch</Link></h4>
+                                <div className="price"><span className="pprice">$80.00</span> <del className="dprice">$120.00</del></div>
+                                <Link to="#" className="remove-cart">Remove</Link>
+                            </div>
+                        </div>
+                        <div className="single-product-item">
+                            <div className="thumb">
+                                <Link to="/"><img src="http://188.225.18.145/assets/images/shop/shop05.jpg" alt="shop"/></Link>
+                            </div>
+                            <div className="content">
+                                <h4 className="title"><Link to="/">Comics Book</Link></h4>
+                                <div className="price"><span className="pprice">$80.00</span> <del className="dprice">$120.00</del></div>
+                                <Link to="#" className="remove-cart">Effacer</Link>
+                            </div>
+                        </div>
+                        <div className="btn-wrapper text-center">
+                            <Link to="/" className="custom-button"><span>Ordonnance</span></Link>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            {/* <!--============= Cart Section Ends Here =============--> */}
         </>
     )
 }

@@ -1955,6 +1955,18 @@ footer {
 }
 
 
+/* wallet section */
+
+.wallet {
+    color: white;
+    padding: 5px;
+    /* font-size: 18px; */
+}
+
+
+/* endwallet section */
+
+
 /*Header Sectionn Starts Here*/
 
 .header-top-wrapper {
@@ -1986,6 +1998,7 @@ footer {
     border: none;
     background: transparent;
     padding-left: 5px;
+    color: white;
 }
 
 .header-top-wrapper .customer-support .select-bar::after {
@@ -2356,7 +2369,7 @@ header {
 }
 
 .header-bottom {
-    padding: 12px 0;
+    padding: 7px 0;
     -webkit-transition: all ease 0.3s;
     -moz-transition: all ease 0.3s;
     transition: all ease 0.3s;
@@ -2798,9 +2811,7 @@ header {
     justify-content: center;
     align-items: center;
     flex-direction: column;
-    background: -moz-linear-gradient(135deg, #f5317f 0%, #ff7c6e 100%);
-    background: -webkit-linear-gradient(135deg, #f5317f 0%, #ff7c6e 100%);
-    background: -ms-linear-gradient(135deg, #f5317f 0%, #ff7c6e 100%);
+    background: #ff8612;
     box-shadow: 0px 5px 3px 0px rgba(245, 49, 127, 0.2);
 }
 
@@ -3452,9 +3463,7 @@ div[class*="auction"] .custom-button {
     -moz-border-radius: 50%;
     border-radius: 50%;
     text-align: center;
-    background: -moz-linear-gradient(135deg, #b122e6 0%, #ff63de 100%);
-    background: -webkit-linear-gradient(135deg, #b122e6 0%, #ff63de 100%);
-    background: -ms-linear-gradient(135deg, #b122e6 0%, #ff63de 100%);
+    background: #ff8612;
     box-shadow: 0px 8px 8px 0px rgba(0, 0, 0, 0.13);
 }
 
@@ -3603,9 +3612,7 @@ div[class*="auction"] .custom-button {
     -moz-border-radius: 50%;
     border-radius: 50%;
     text-align: center;
-    background: -moz-linear-gradient(135deg, #b122e6 0%, #ff63de 100%);
-    background: -webkit-linear-gradient(135deg, #b122e6 0%, #ff63de 100%);
-    background: -ms-linear-gradient(135deg, #b122e6 0%, #ff63de 100%);
+    background: #ff8612;
     box-shadow: 0px 8px 8px 0px rgba(0, 0, 0, 0.13);
 }
 
@@ -3866,9 +3873,7 @@ div[class*="auction"] .custom-button {
     -moz-border-radius: 50%;
     border-radius: 50%;
     text-align: center;
-    background: -moz-linear-gradient(135deg, #b122e6 0%, #ff63de 100%);
-    background: -webkit-linear-gradient(135deg, #b122e6 0%, #ff63de 100%);
-    background: -ms-linear-gradient(135deg, #b122e6 0%, #ff63de 100%);
+    background: #ff8612;
     box-shadow: 0px 8px 8px 0px rgba(0, 0, 0, 0.13);
 }
 
@@ -4033,9 +4038,7 @@ div[class*="auction"] .custom-button {
     -moz-border-radius: 50%;
     border-radius: 50%;
     text-align: center;
-    background: -moz-linear-gradient(135deg, #b122e6 0%, #ff63de 100%);
-    background: -webkit-linear-gradient(135deg, #b122e6 0%, #ff63de 100%);
-    background: -ms-linear-gradient(135deg, #b122e6 0%, #ff63de 100%);
+    background: #ff8612;
     box-shadow: 0px 8px 8px 0px rgba(0, 0, 0, 0.13);
 }
 
@@ -5189,9 +5192,7 @@ div[class*="auction"] .custom-button {
     -moz-border-radius: 50%;
     border-radius: 50%;
     text-align: center;
-    background: -moz-linear-gradient(135deg, #b122e6 0%, #ff63de 100%);
-    background: -webkit-linear-gradient(135deg, #b122e6 0%, #ff63de 100%);
-    background: -ms-linear-gradient(135deg, #b122e6 0%, #ff63de 100%);
+    background: #ff8612;
     box-shadow: 0px 8px 8px 0px rgba(0, 0, 0, 0.13);
 }
 
