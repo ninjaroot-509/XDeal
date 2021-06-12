@@ -52,7 +52,7 @@ const Home = () => {
 
             <div className="browse-section ash-bg">
                 {/* <!--============= Hightlight Slider Section Starts Here =============--> */}
-                <div className="browse-slider-section mt--140">
+                {/* <div className="browse-slider-section mt--140">
                     <div className="container">
                         <div className="section-header-2 cl-white mb-4">
                             <div className="left">
@@ -64,7 +64,7 @@ const Home = () => {
                             </div>
                         </div>
                         <div className="m--15">
-                            <div className="browse-slider owl-theme owl-carousel">
+                            <div className="browse-slider owl-theme">
                                 <Link to="/" className="browse-item">
                                     <img src="http://188.225.18.145/assets/images/auction/01.png" alt="auction"/>
                                     <span className="info">Vehicles</span>
@@ -92,7 +92,7 @@ const Home = () => {
                             </div>
                         </div>
                     </div>
-                </div>
+                </div> */}
                 {/* <!--============= Hightlight Slider Section Ends Here =============--> */}
 
                 {/* <!--============= Car Auction Section Starts Here =============--> */}
@@ -885,7 +885,7 @@ const Home = () => {
                         </div>
                         <Link to="/" className="normal-button">View All</Link>
                     </div>
-                    <Carousel className="auction-slider-4 owl-theme owl-carousel">
+                    <Carousel className="auction-slider-4 owl-theme">
                         <div className="auction-item-4">
                             <div className="auction-thumb">
                                 <Link to="/"><img src="http://188.225.18.145/assets/images/auction/realstate/auction-1.png" alt="realstate"/></Link>
@@ -1594,7 +1594,7 @@ const Home = () => {
                         <p>Our hard work is paying off. Great reviews from amazing customers.</p>
                     </div>
                     <div className="m--15">
-                        <div className="client-slider owl-theme owl-carousel">
+                        <div className="client-slider owl-theme">
                             <div className="client-item">
                                 <div className="client-content">
                                     <p>I can't stop bidding! It's a great way to spend some time and I want everything on Sbidu.</p>

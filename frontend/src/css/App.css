@@ -2111,8 +2111,8 @@ header {
     -webkit-border-radius: 20px;
     -moz-border-radius: 20px;
     border-radius: 20px;
-    background-color: rgba(18, 30, 105, 0.2);
-    border: 1px solid rgba(255, 255, 255, 0.3);
+    background-color: rgba(26, 40, 134, 0.2);
+    /* border: 1px solid rgba(255, 255, 255, 0.3); */
     color: #ffffff;
     padding: 0 45px 0 20px;
 }
@@ -2206,6 +2206,7 @@ header {
     text-transform: capitalize;
     font-weight: 500;
     font-family: "Roboto", sans-serif;
+    text-decoration: none;
 }
 
 @media (max-width: 1199px) and (min-width: 992px) {

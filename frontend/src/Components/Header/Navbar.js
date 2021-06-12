@@ -79,7 +79,7 @@ const Navbar = ({theme, toggleTheme}) => {
                     <div className="loader-inner"></div>
                 </div>
             </div> */}
-        <Link to="/" className="scrollToTop"><i className="fas fa-angle-up"></i></Link>
+        <Link to="/" className={`scrollToTop ${scroll}`}><i className="fas fa-angle-up"></i></Link>
         <div className={`overlay ${menu}`}></div>
     {/* <!--============= ScrollToTop Section Ends Here =============--> */}
 
