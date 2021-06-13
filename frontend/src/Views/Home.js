@@ -75,7 +75,7 @@ const Home = () => {
                             </div>
                         </div>
                         <div className="m--15">
-                            <OwlCarousel loop autoplay dots={false} items={`${widthdl <= 650? 1 : widthdl <= 750? 3 : widthdl <= 900? 4 : 5}`} animateIn className="browse-slider owl-theme">
+                            <OwlCarousel loop autoplay dots={false} items={`${widthdl <= 650? 1 : widthdl <= 850? 3 : widthdl <= 900? 4 : 5}`} animateIn className="browse-slider owl-theme">
                                 <Link to="/" className="browse-item">
                                     <img src="http://188.225.18.145/assets/images/auction/01.png" alt="auction"/>
                                     <span className="info">Vehicles</span>
