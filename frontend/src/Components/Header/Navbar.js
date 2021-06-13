@@ -1,4 +1,4 @@
-import React, { useState, useEffect } from 'react'
+import React, { useState, useEffect, useRef } from 'react'
 import { getToken, getUser, removeUserSession } from '../Common/Auth/Sessions';
 import { Link } from 'react-router-dom'
 import request from '../Common/HttpRequests'
@@ -27,7 +27,7 @@ const Navbar = ({theme, toggleTheme}) => {
 
 
     const getwallet = () => {
-        if (getUser()) {
+        if (getToken()) {
             request.getWallet().then(res => setWallet(res))
         }
     }
@@ -72,6 +72,10 @@ const Navbar = ({theme, toggleTheme}) => {
         }
     };
 
+    const scrollTop = useRef(null)
+
+    const executeScroll = () => scrollTop.current.scrollIntoView()
+
     return (
         <>
             {/* <div className="overlayer" id="overlayer">
@@ -79,7 +83,7 @@ const Navbar = ({theme, toggleTheme}) => {
                     <div className="loader-inner"></div>
                 </div>
             </div> */}
-        <Link to="/" className={`scrollToTop ${scroll}`}><i className="fas fa-angle-up"></i></Link>
+        <button type="button" onClick={executeScroll} className={`scrollToTop ${scroll}`}><i className="fas fa-angle-up"></i></button>
         <div className={`overlay ${menu}`}></div>
     {/* <!--============= ScrollToTop Section Ends Here =============--> */}
 
@@ -108,7 +112,7 @@ const Navbar = ({theme, toggleTheme}) => {
                         </div>
                     </div>
                 </div>
-                <div className={`header-bottom ${scroll}`}>
+                <div className={`header-bottom ${scroll}`} ref={scrollTop}>
                     <div className="container">
                         <div className="header-wrapper">
                             <div className="logo">

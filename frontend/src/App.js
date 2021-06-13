@@ -43,11 +43,11 @@ function App() {
       <ToastProvider>
         <Router>
           <GlobalStyles />
-          {getToken()?
+          {/* {getToken()? */}
             <Navbar toggleTheme={toggleTheme} theme={theme}/>
-            :
-            ''
-          }
+          {/* //   :
+          //   ''
+          // } */}
           
           <Switch>
             <PrivateRoute exact path="/" component={Home} />

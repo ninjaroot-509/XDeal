@@ -1,6 +1,5 @@
 import React, { useState } from 'react'
 import { Link } from 'react-router-dom';
-import './auth.css'
 import { setUserSession } from '../Components/Common/Auth/Sessions'
 import axios from 'axios'
 import { useToasts } from 'react-toast-notifications';
@@ -47,58 +46,77 @@ const Login = () => {
         else if (ev.target.name === 'password') setPassword(ev.target.value)
     }
     return (
-        <div className="container-login100">
-            <div className="wrap-login100 p-t-0 p-b-20">
-                <form onSubmit={handleLoginSubmit} className="login100-form validate-form">
-                    <span className="login100-form-title p-b-37">
-                        S'identifier
-                    </span>
-
-                    <div className="wrap-input100 validate-input m-b-20" data-validate="Entrez votre nom d'utilisateur">
-                        <input className="input100" type="text" name="username" onChange={handleInputChange} value={username} placeholder="Entrez votre nom d'utilisateur" />
-                        <span className="focus-input100"></span>
-                    </div>
-
-                    <div className="wrap-input100 validate-input m-b-25" data-validate="Entrer le mot de passe">
-                        <input className="input100" type="password" name="password" onChange={handleInputChange} value={password} placeholder="Entrer le mot de passe" />
-                        <span className="focus-input100"></span>
-                    </div>
-
-                    <div className="container-login100-form-btn">
-                        <button disabled={load} type="submit" className="login100-form-btn">
-                            Connecter
-                        </button>
-                    </div>
-
-                    <div className="text-center p-t-40 p-b-15">
-                        <span className="txt1">
-                            Ou connectez-vous avec
-                        </span>
-                    </div>
-
-                    <div className="flex-c p-b-30">
-                        <a href="#" className="login100-social-item">
-                        <img src={process.env.PUBLIC_URL + '/static/assets/img/icons/icon-google.png' } alt="Google" />
-                        </a>
-
-                        <a href="#" className="login100-social-item">
-                            <i className="fab fa-facebook-f"></i>
-                        </a>
-                    </div>
-
-                    <div className="btn-animated text-center">
-                        Vous êtes nouveau?
-                    </div>
-                    <div className="text-center p-b-5">
-                        <Link to="/register" className="txt2 hov1">
-                            Creer un compte !?
-                        </Link>
-                    </div>
-                </form>
-
-
+        <>
+            {/* <!--============= Hero Section Starts Here =============--> */}
+            <div className="hero-section">
+                {/* <div className="container">
+                    <ul className="breadcrumb">
+                        <li>
+                            <Link to="/">Home</Link>
+                        </li>
+                        <li>
+                            <Link to="/">Pages</Link>
+                        </li>
+                        <li>
+                            <span>S'identifier</span>
+                        </li>
+                    </ul>
+                </div> */}
+                <div className="bg_img hero-bg bottom_center" style={{backgroundImage: "url(" + "http://188.225.18.145/assets/images/banner/hero-bg.png" + ")"}}></div>
             </div>
-        </div>
+            {/* <!--============= Hero Section Ends Here =============--> */}
+
+
+            {/* <!--============= Account Section Starts Here =============--> */}
+            <section className="account-section padding-bottom">
+                <div className="container">
+                    <div className="account-wrapper mt--100 mt-lg--440">
+                        <div className="left-side">
+                            <div className="section-header">
+                                <h2 className="title">Hello, Bienvenue!</h2>
+                                <p>Vous pouvez vous connecter à votre compte Dealx ici.</p>
+                            </div>
+                            <ul className="login-with">
+                                <li>
+                                    <Link to="/"><i className="fab fa-facebook"></i>Connectez-vous avec Facebook</Link>
+                                </li>
+                                <li>
+                                    <Link to="/"><i className="fab fa-google-plus"></i>Connectez-vous avec Google</Link>
+                                </li>
+                            </ul>
+                            <div className="or">
+                                <span>Ou alors</span>
+                            </div>
+                            <form className="login-form" onSubmit={handleLoginSubmit}>
+                                <div className="form-group mb-30">
+                                    <label htmlFor="login-email"><i className="far fa-user"></i></label>
+                                    <input type="text" name="username" onChange={handleInputChange} value={username} placeholder="Entrez votre nom d'utilisateur"/>
+                                </div>
+                                <div className="form-group">
+                                    <label htmlFor="login-pass"><i className="fas fa-lock"></i></label>
+                                    <input type="password" name="password" onChange={handleInputChange} value={password} placeholder="Entrez votre Mot de passe"/>
+                                    <span className="pass-type"><i className="fas fa-eye"></i></span>
+                                </div>
+                                <div className="form-group">
+                                    <Link to="/">Mot de passe oublié?</Link>
+                                </div>
+                                <div className="form-group mb-0">
+                                    <button type="submit" className="custom-button" disabled={load}>CONNECTER</button>
+                                </div>
+                            </form>
+                        </div>
+                        <div className="right-side cl-white">
+                            <div className="section-header mb-0">
+                                <h3 className="title mt-0">NOUVEAU ICI?</h3>
+                                <p>Inscrivez-vous et créez votre compte</p>
+                                <Link to="/register" disabled={load} className="custom-button transparent">S'inscrire</Link>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            {/* <!--============= Account Section Ends Here =============--> */}
+        </>
     )
 }
 export default Login

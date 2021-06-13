@@ -4,20 +4,31 @@ import"react-responsive-carousel/lib/styles/carousel.min.css"; // requires a loa
 import { Carousel } from 'react-responsive-carousel';
 import { Link } from 'react-router-dom';
 import Skeleton from 'react-loading-skeleton';
+import OwlCarousel from 'react-owl-carousel';
+import 'owl.carousel/dist/assets/owl.carousel.css';
+import 'owl.carousel/dist/assets/owl.theme.default.css';
 
 const Home = () => {
+    const [widthdl, setWidth] = useState(window.innerWidth);
     const [load, setLoad] = useState(true)
     const [categoryList, setCategoryList] = useState([])
+    
+    useEffect(() => {
+        window.addEventListener('resize', handleWindowSizeChange);
+        return () => {
+            window.removeEventListener('resize', handleWindowSizeChange);
+        }
+    }, []);
+
+    const handleWindowSizeChange = () => {
+            setWidth(window.innerWidth);
+    }
 
     useEffect(() => {
         if (categoryList.length === 0) {
             request.getCategory().then(res => { setCategoryList(res) })
         }
     }, [])
-
-    const quizsection = useRef(null)
-
-    const executeScroll = () => quizsection.current.scrollIntoView()
 
     return (
         <>
@@ -52,19 +63,19 @@ const Home = () => {
 
             <div className="browse-section ash-bg">
                 {/* <!--============= Hightlight Slider Section Starts Here =============--> */}
-                {/* <div className="browse-slider-section mt--140">
+                <div className="browse-slider-section mt--140">
                     <div className="container">
                         <div className="section-header-2 cl-white mb-4">
                             <div className="left">
                                 <h6 className="title pl-0 w-100">Parcourir les points forts</h6>
                             </div>
                             <div className="slider-nav">
-                                <Link to="/" className="bro-prev"><i className="flaticon-left-arrow"></i></Link>
-                                <Link to="/" className="bro-next active"><i className="flaticon-right-arrow"></i></Link>
+                                <Link to="/" className="bro-prev"><i className="fas fa-arrow-left"></i></Link>
+                                <Link to="/" className="bro-next active"><i className="fas fa-arrow-right"></i></Link>
                             </div>
                         </div>
                         <div className="m--15">
-                            <div className="browse-slider owl-theme">
+                            <OwlCarousel loop autoplay dots={false} items={`${widthdl <= 650? 1 : widthdl <= 750? 3 : widthdl <= 900? 4 : 5}`} animateIn className="browse-slider owl-theme">
                                 <Link to="/" className="browse-item">
                                     <img src="http://188.225.18.145/assets/images/auction/01.png" alt="auction"/>
                                     <span className="info">Vehicles</span>
@@ -89,10 +100,10 @@ const Home = () => {
                                     <img src="http://188.225.18.145/assets/images/auction/06.png" alt="auction"/>
                                     <span className="info">Real Estate</span>
                                 </Link>
-                            </div>
+                            </OwlCarousel>
                         </div>
                     </div>
-                </div> */}
+                </div>
                 {/* <!--============= Hightlight Slider Section Ends Here =============--> */}
 
                 {/* <!--============= Car Auction Section Starts Here =============--> */}
@@ -885,7 +896,7 @@ const Home = () => {
                         </div>
                         <Link to="/" className="normal-button">View All</Link>
                     </div>
-                    <Carousel className="auction-slider-4 owl-theme">
+                    <OwlCarousel loop autoplay dots={false} items={1} className="auction-slider-4 owl-theme">
                         <div className="auction-item-4">
                             <div className="auction-thumb">
                                 <Link to="/"><img src="http://188.225.18.145/assets/images/auction/realstate/auction-1.png" alt="realstate"/></Link>
@@ -1076,12 +1087,12 @@ const Home = () => {
                                 </div>
                             </div>
                         </div>
-                    </Carousel>
-                    {/* <div className="slider-nav real-style ml-auto">
-                        <Link to="/" className="real-prev"><i className="flaticon-left-arrow"></i></Link>
+                    </OwlCarousel>
+                    <div className="slider-nav real-style ml-auto">
+                        <Link to="/" className="real-prev"><i className="fas fa-arrow-left"></i></Link>
                         <div className="pagination"></div>
-                        <Link to="/" className="real-next active"><i className="flaticon-right-arrow"></i></Link>
-                    </div> */}
+                        <Link to="/" className="real-next active"><i className="fas fa-arrow-right"></i></Link>
+                    </div>
                 </div>
             </section>
             {/* <!--============= Real Estate Section Starts Here =============--> */}
@@ -1099,12 +1110,12 @@ const Home = () => {
                                     </div>
                                     <h2 className="title">Electronics</h2>
                                 </div>
-                                {/* <div className="slider-nav">
-                                    <Link to="/" className="electro-prev"><i className="flaticon-left-arrow"></i></Link>
-                                    <Link to="/" className="electro-next active"><i className="flaticon-right-arrow"></i></Link>
-                                </div> */}
+                                <div className="slider-nav">
+                                    <Link to="/" className="electro-prev"><i className="fas fa-arrow-left"></i></Link>
+                                    <Link to="/" className="electro-next active"><i className="fas fa-arrow-right"></i></Link>
+                                </div>
                             </div>
-                            <Carousel className="auction-slider-1 owl-theme">
+                            <OwlCarousel loop autoplay dots={false} items={1} className="auction-slider-1 owl-theme">
                                 <div className="slide-item">
                                     <div className="auction-item-1">
                                         <div className="auction-thumb">
@@ -1309,7 +1320,7 @@ const Home = () => {
                                         </div>
                                     </div>
                                 </div>
-                            </Carousel>
+                            </OwlCarousel>
                         </div>
                         <div className="col-xl-6 col-lg-8 mb-50">
                             <div className="section-header-2">
@@ -1319,12 +1330,12 @@ const Home = () => {
                                     </div>
                                     <h2 className="title">Art</h2>
                                 </div>
-                                {/* <div className="slider-nav">
-                                    <Link to="/" className="art-prev"><i className="flaticon-left-arrow"></i></Link>
-                                    <Link to="/" className="art-next active"><i className="flaticon-right-arrow"></i></Link>
-                                </div> */}
+                                <div className="slider-nav">
+                                    <Link to="/" className="art-prev"><i className="fas fa-arrow-left"></i></Link>
+                                    <Link to="/" className="art-next active"><i className="fas fa-arrow-right"></i></Link>
+                                </div>
                             </div>
-                            <Carousel className="auction-slider-2 owl-">
+                            <OwlCarousel loop autoplay dots={false} items={1} className="auction-slider-2 owl-">
                                 <div className="slide-item">
                                     <div className="auction-item-1">
                                         <div className="auction-thumb">
@@ -1529,7 +1540,7 @@ const Home = () => {
                                         </div>
                                     </div>
                                 </div>
-                            </Carousel>
+                            </OwlCarousel>
                         </div>
                     </div>
                 </div>
@@ -1594,7 +1605,7 @@ const Home = () => {
                         <p>Our hard work is paying off. Great reviews from amazing customers.</p>
                     </div>
                     <div className="m--15">
-                        <div className="client-slider owl-theme">
+                        <OwlCarousel loop autoplay dots={false} items={3} className="client-slider owl-theme">
                             <div className="client-item">
                                 <div className="client-content">
                                     <p>I can't stop bidding! It's a great way to spend some time and I want everything on Sbidu.</p>
@@ -1661,7 +1672,7 @@ const Home = () => {
                                     </div>
                                 </div>
                             </div>
-                        </div>
+                        </OwlCarousel>
                     </div>
                 </div>
             </section>
