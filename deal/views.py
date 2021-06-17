@@ -5,6 +5,10 @@ from django.conf import settings
 import moncashify
 import random
 import string
+from rest_framework import serializers
+from datetime import datetime, timedelta, time
+from itertools import chain
+from operator import attrgetter
 from .serializers import *
 from .models import *
 from rest_framework.decorators import api_view
@@ -29,6 +33,15 @@ def index(request):
 def create_ref_code():
     return ''.join(random.choices(string.ascii_lowercase + string.digits, k=6))
 
+class GlobalBid(APIView):
+    def get(self, request, format=None):
+        prod = BidPro.objects.filter(is_active=True)  
+        work = BidWork.objects.filter(is_active=True)  
+        deals = sorted(chain(prod,work), key=attrgetter('title'))
+        serializer = BidProSerializer(prod, many=True)
+        serializer1 = BidWorkSerializer(work, many=True)
+        sera = serializer.data + serializer1.data
+        return JsonResponse(sera, safe=False)
 
 class WalletView(APIView):
     def get_object(self, pk):

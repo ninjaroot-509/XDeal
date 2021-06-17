@@ -1,7 +1,6 @@
 import React from 'react';
 import './css/App.css';
 import './css/bootstrap.min.css';
-import './css/bootstrap.min.css';
 import './css/animate.css';
 import './css/nice-select.css';
 import './css/owl.min.css';

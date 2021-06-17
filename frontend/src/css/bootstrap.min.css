@@ -119,7 +119,6 @@ dl,
 ol,
 ul {
     margin-top: 0;
-    margin-bottom: 1rem
 }
 
 ol ol,
@@ -175,7 +174,7 @@ a {
 
 a:hover {
     color: #0056b3;
-    text-decoration: underline
+    text-decoration: none
 }
 
 a:not([href]) {
@@ -3322,12 +3321,12 @@ fieldset:disabled a.btn {
 
 .btn-link:hover {
     color: #0056b3;
-    text-decoration: underline
+    text-decoration: none
 }
 
 .btn-link.focus,
 .btn-link:focus {
-    text-decoration: underline;
+    text-decoration: none;
     box-shadow: none
 }
 
@@ -5257,7 +5256,7 @@ input[type=submit].btn-block {
 }
 
 .breadcrumb-item+.breadcrumb-item:hover::before {
-    text-decoration: underline
+    text-decoration: none
 }
 
 .breadcrumb-item+.breadcrumb-item:hover::before {
@@ -10498,13 +10497,13 @@ a.text-dark:hover {
 
 @media print {
     *,
-    ::after,
-    ::before {
+     ::after,
+     ::before {
         text-shadow: none!important;
         box-shadow: none!important
     }
     a:not(.btn) {
-        text-decoration: underline
+        text-decoration: none
     }
     abbr[title]::after {
         content: " (" attr(title) ")"

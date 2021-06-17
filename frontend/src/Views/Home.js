@@ -1,17 +1,18 @@
 import React, { useState, useEffect, useRef } from 'react'
 import request from '../Components/Common/HttpRequests'
-import"react-responsive-carousel/lib/styles/carousel.min.css"; // requires a loader
-import { Carousel } from 'react-responsive-carousel';
+// import"react-responsive-carousel/lib/styles/carousel.min.css"; // requires a loader
+// import { Carousel } from 'react-responsive-carousel';
 import { Link } from 'react-router-dom';
 import Skeleton from 'react-loading-skeleton';
 import OwlCarousel from 'react-owl-carousel';
 import 'owl.carousel/dist/assets/owl.carousel.css';
 import 'owl.carousel/dist/assets/owl.theme.default.css';
+import BidTable from './BidTable'
 
 const Home = () => {
     const [widthdl, setWidth] = useState(window.innerWidth);
     const [load, setLoad] = useState(true)
-    const [categoryList, setCategoryList] = useState([])
+    // const [categoryList, setCategoryList] = useState([])
     
     useEffect(() => {
         window.addEventListener('resize', handleWindowSizeChange);
@@ -24,17 +25,17 @@ const Home = () => {
             setWidth(window.innerWidth);
     }
 
-    useEffect(() => {
-        if (categoryList.length === 0) {
-            request.getCategory().then(res => { setCategoryList(res) })
-        }
-    }, [])
+    // useEffect(() => {
+    //     if (categoryList.length === 0) {
+    //         request.getCategory().then(res => { setCategoryList(res) })
+    //     }
+    // }, [])
 
     return (
         <>
             {/* <!--============= Banner Section Starts Here =============--> */}
             <section className="banner-section bg_img" 
-            style={{backgroundImage: "url(" + "http://188.225.18.145/assets/images/banner/banner-bg-1.png" + ")"}}>
+            style={{background: '-webkit-linear-gradient(88deg, #007bff 30%, #00a 100%)'}}>
                 <div className="container">
                     <div className="row align-items-center justify-content-between">
                         <div className="col-lg-6 col-xl-6">
@@ -44,7 +45,7 @@ const Home = () => {
                                 <p>
                                     La vente aux enchères en ligne est l'endroit où tout le monde va à magasiner, à vendre et à donner, tout en découvrant la variété et l'abordabilité.
                                 </p>
-                                <Link to="/" className="custom-button yellow btn-large">Commencer</Link>
+                                <Link to="/" className="custom-button btn-large">Commencer</Link>
                             </div>
                         </div>
                         <div className="d-none d-lg-block col-lg-6">
@@ -75,7 +76,7 @@ const Home = () => {
                             </div>
                         </div>
                         <div className="m--15">
-                            <OwlCarousel loop autoplay dots={false} items={`${widthdl <= 650? 1 : widthdl <= 850? 3 : widthdl <= 900? 4 : 5}`} animateIn className="browse-slider owl-theme">
+                            <OwlCarousel loop autoplay dots={false} items={`${widthdl <= 650? 1 : widthdl <= 720? 2 : widthdl <= 850? 3 : widthdl <= 1000? 4 : 5}`} animateIn className="browse-slider owl-theme">
                                 <Link to="/" className="browse-item">
                                     <img src="http://188.225.18.145/assets/images/auction/01.png" alt="auction"/>
                                     <span className="info">Vehicles</span>
@@ -105,7 +106,17 @@ const Home = () => {
                     </div>
                 </div>
                 {/* <!--============= Hightlight Slider Section Ends Here =============--> */}
+                
 
+
+
+                {/* bid table */}
+                <BidTable />
+                {/* end bid */}
+
+
+
+                
                 {/* <!--============= Car Auction Section Starts Here =============--> */}
                 <section className="car-auction-section padding-bottom padding-top pos-rel oh">
                     <div className="car-bg"><img src="http://188.225.18.145/assets/images/auction/car/car-bg.png" alt="car"/></div>
@@ -1605,7 +1616,7 @@ const Home = () => {
                         <p>Our hard work is paying off. Great reviews from amazing customers.</p>
                     </div>
                     <div className="m--15">
-                        <OwlCarousel loop autoplay dots={false} items={3} className="client-slider owl-theme">
+                        <OwlCarousel loop autoplay dots={false} items={`${widthdl <= 700? 1 : 3}`} animateIn className="client-slider owl-theme">
                             <div className="client-item">
                                 <div className="client-content">
                                     <p>I can't stop bidding! It's a great way to spend some time and I want everything on Sbidu.</p>

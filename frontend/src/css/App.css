@@ -550,8 +550,8 @@ p a:hover {
 a {
     display: inline-block;
     -webkit-transition: all ease 0.3s;
-    -moz-transition: all ease 0.3s;
     transition: all ease 0.3s;
+    text-decoration: none;
 }
 
 a:hover {
@@ -1031,7 +1031,6 @@ input[type="submit"] {
 .c-thumb img {
     width: 100%;
     -webkit-transition: all ease 0.3s;
-    -moz-transition: all ease 0.3s;
     transition: all ease 0.3s;
 }
 
@@ -1108,7 +1107,6 @@ input[type="submit"] {
     z-index: 99;
     background: rgba(0, 0, 0, 0.7);
     -webkit-transition: all ease 0.3s;
-    -moz-transition: all ease 0.3s;
     transition: all ease 0.3s;
     visibility: hidden;
     opacity: 0;
@@ -1513,9 +1511,7 @@ input[type="submit"] {
 .slider-nav a.active,
 .slider-nav a:hover {
     color: #ffffff;
-    background: -moz-linear-gradient(45deg, #d73df5 0%, #8f3df5 100%);
     background: -webkit-linear-gradient(45deg, #d73df5 0%, #8f3df5 100%);
-    background: -ms-linear-gradient(45deg, #d73df5 0%, #8f3df5 100%);
     box-shadow: 0.731px 5.955px 13px 0px rgba(40, 58, 140, 0.25);
 }
 
@@ -2150,7 +2146,6 @@ header {
         top: 75%;
         right: 15px;
         -webkit-transition: all ease 0.3s;
-        -moz-transition: all ease 0.3s;
         transition: all ease 0.3s;
         visibility: hidden;
         opacity: 0;
@@ -2191,7 +2186,6 @@ header {
 .menu {
     align-items: center;
     -webkit-transition: all ease 0.3s;
-    -moz-transition: all ease 0.3s;
     transition: all ease 0.3s;
 }
 
@@ -2228,7 +2222,6 @@ header {
         -ms-transform: scaleY(0);
         transform: scaleY(0);
         -webkit-transition: all ease 0.3s;
-        -moz-transition: all ease 0.3s;
         transition: all ease 0.3s;
     }
     .menu li .submenu li a {
@@ -2334,7 +2327,6 @@ header {
     height: 3px;
     width: 100%;
     -webkit-transition: all ease 0.3s;
-    -moz-transition: all ease 0.3s;
     transition: all ease 0.3s;
     background-color: #ffffff;
     left: 0;
@@ -2372,7 +2364,6 @@ header {
 .header-bottom {
     padding: 7px 0;
     -webkit-transition: all ease 0.3s;
-    -moz-transition: all ease 0.3s;
     transition: all ease 0.3s;
 }
 
@@ -2402,7 +2393,6 @@ header {
     top: 0;
     z-index: 9999;
     -webkit-transition: 0.7s ease;
-    -moz-transition: 0.7s ease;
     -o-transition: 0.7s ease;
     transition: 0.7s ease;
     -ms-transform: translateX(350px);
@@ -2509,7 +2499,6 @@ header {
     text-transform: uppercase;
     margin-top: 10px;
     -webkit-transition: all 0.3s ease-in;
-    -moz-transition: all 0.3s ease-in;
     -o-transition: all 0.3s ease-in;
     transition: all 0.3s ease-in;
 }
@@ -2773,9 +2762,7 @@ header {
 .browse-item:hover,
 .browse-item.active {
     color: #ffffff;
-    background: -moz-linear-gradient(88deg, #005bff 4%, #006bff 58%, #007bff 100%);
     background: -webkit-linear-gradient(88deg, #005bff 4%, #006bff 58%, #007bff 100%);
-    background: -ms-linear-gradient(88deg, #005bff 4%, #006bff 58%, #007bff 100%);
 }
 
 .browse-slider-section {
@@ -3044,9 +3031,7 @@ header {
 
 .browse-item-2 .badges {
     border-radius: 50%;
-    background: -moz-linear-gradient(-73deg, #ff9612 4%, #ff8612 58%, #ff7612 100%);
     background: -webkit-linear-gradient(-73deg, #ff9612 4%, #ff8612 58%, #ff7612 100%);
-    background: -ms-linear-gradient(-73deg, #ff9612 4%, #ff8612 58%, #ff7612 100%);
     box-shadow: 0px 6px 10px 0px rgba(55, 34, 154, 0.22);
     color: #ffffff;
     font-size: 13px;
@@ -3157,9 +3142,7 @@ header {
     line-height: 40px;
     font-size: 16px;
     text-transform: uppercase;
-    background: -moz-linear-gradient(166deg, #f22876 0%, #ff8612 100%);
     background: -webkit-linear-gradient(166deg, #f22876 0%, #ff8612 100%);
-    background: -ms-linear-gradient(166deg, #f22876 0%, #ff8612 100%);
     box-shadow: 0px 3px 5px 0px rgba(162, 44, 202, 0.3);
 }
 
@@ -3189,18 +3172,14 @@ header {
     -webkit-border-radius: 50%;
     -moz-border-radius: 50%;
     border-radius: 50%;
-    background: -moz-linear-gradient(166deg, #f22876 0%, #ff8612 100%);
     background: -webkit-linear-gradient(166deg, #f22876 0%, #ff8612 100%);
-    background: -ms-linear-gradient(166deg, #f22876 0%, #ff8612 100%);
     top: 3px;
     left: 3px;
     display: block;
 }
 
 .widget .ui-slider-range {
-    background: -moz-linear-gradient(166deg, #f22876 0%, #ff8612 100%);
     background: -webkit-linear-gradient(166deg, #f22876 0%, #ff8612 100%);
-    background: -ms-linear-gradient(166deg, #f22876 0%, #ff8612 100%);
 }
 
 .widget .ui-widget.ui-widget-content {
@@ -4336,7 +4315,6 @@ div[class*="auction"] .custom-button {
     background: #ee4730;
     width: 0;
     -webkit-transition: all ease 0.3s;
-    -moz-transition: all ease 0.3s;
     transition: all ease 0.3s;
 }
 
@@ -4730,9 +4708,7 @@ div[class*="auction"] .custom-button {
     padding: 20px;
     line-height: 1;
     z-index: 2;
-    background: -moz-linear-gradient(135deg, #2cbfc7 0%, #46eeaa 100%);
-    background: -webkit-linear-gradient(135deg, #2cbfc7 0%, #46eeaa 100%);
-    background: -ms-linear-gradient(135deg, #2cbfc7 0%, #46eeaa 100%);
+    background: -webkit-linear-gradient(135deg, rgb(96 139 234) 30%, rgb(31 22 162) 100%);
     clip-path: polygon(100% 0, 0% 100%, 0 0);
     -webkit-clip-path: polygon(100% 0, 0% 100%, 0 0);
     text-align: left;
@@ -6144,9 +6120,7 @@ div[class*="auction"] .custom-button {
     -webkit-border-radius: 50%;
     -moz-border-radius: 50%;
     border-radius: 50%;
-    background: -moz-linear-gradient(166deg, #f22876 0%, #ff8612 100%);
     background: -webkit-linear-gradient(166deg, #f22876 0%, #ff8612 100%);
-    background: -ms-linear-gradient(166deg, #f22876 0%, #ff8612 100%);
     box-shadow: 0px 3px 5px 0px rgba(162, 44, 202, 0.3);
     color: #ffffff;
     top: 15px;
@@ -6533,9 +6507,7 @@ div[class*="auction"] .custom-button {
 
 .faq-item .faq-title .right-icon {
     border-radius: 50%;
-    background: -moz-linear-gradient(90deg, #ff8612 0%, #ff7612 100%);
     background: -webkit-linear-gradient(90deg, #ff8612 0%, #ff7612 100%);
-    background: -ms-linear-gradient(90deg, #ff8612 0%, #ff7612 100%);
     width: 40px;
     height: 40px;
     line-height: 40px;
@@ -6554,7 +6526,6 @@ div[class*="auction"] .custom-button {
     background: #ffffff;
     top: 50%;
     -webkit-transition: all ease 0.3s;
-    -moz-transition: all ease 0.3s;
     transition: all ease 0.3s;
     left: 50%;
     -webkit-transform: translate(-50%, -50%);
@@ -6791,9 +6762,7 @@ div[class*="auction"] .custom-button {
 .pagination li a.active,
 .pagination li a:hover {
     color: #ffffff;
-    background: -moz-linear-gradient(166deg, #f22876 0%, #ff8612 100%);
     background: -webkit-linear-gradient(166deg, #f22876 0%, #ff8612 100%);
-    background: -ms-linear-gradient(166deg, #f22876 0%, #ff8612 100%);
 }
 
 
@@ -6887,9 +6856,7 @@ div[class*="auction"] .custom-button {
 .det-nav:hover,
 .det-nav.active {
     color: #ffffff;
-    background: -moz-linear-gradient(7deg, #ec1379 0%, #6c0092 100%);
     background: -webkit-linear-gradient(7deg, #ec1379 0%, #6c0092 100%);
-    background: -ms-linear-gradient(7deg, #ec1379 0%, #6c0092 100%);
     box-shadow: 0px 3px 7px 0px rgba(0, 0, 0, 0.35);
 }
 
@@ -7687,9 +7654,7 @@ div[class*="auction"] .custom-button {
     border-radius: 50%;
     font-size: 16px;
     color: #ffffff;
-    background: -moz-linear-gradient(135deg, #8739e6 0%, #5496ff 100%);
     background: -webkit-linear-gradient(135deg, #8739e6 0%, #5496ff 100%);
-    background: -ms-linear-gradient(135deg, #8739e6 0%, #5496ff 100%);
     box-shadow: 0px 19px 56px 0px rgba(0, 0, 0, 0.2);
     margin: 0;
 }
@@ -7810,7 +7775,6 @@ div[class*="auction"] .custom-button {
     position: absolute;
     content: "";
     -webkit-transition: all ease 0.3s;
-    -moz-transition: all ease 0.3s;
     transition: all ease 0.3s;
 }
 
@@ -7851,7 +7815,6 @@ div[class*="auction"] .custom-button {
     padding: 13px 0;
     border-bottom: 1px solid rgba(215, 217, 245, 0.502);
     -webkit-transition: all ease 0.3s;
-    -moz-transition: all ease 0.3s;
     transition: all ease 0.3s;
 }
 
@@ -7996,9 +7959,7 @@ div[class*="auction"] .custom-button {
 
 .dash-bid-item .button-area li .custom-button.active {
     color: #ffffff;
-    background: -moz-linear-gradient(92deg, #ff8359 0%, #ffdf40 100%);
     background: -webkit-linear-gradient(92deg, #ff8359 0%, #ffdf40 100%);
-    background: -ms-linear-gradient(92deg, #ff8359 0%, #ffdf40 100%);
 }
 
 .dash-bid-item .button-area .list li {
@@ -8211,7 +8172,6 @@ div[class*="auction"] .custom-button {
     padding: 13px 0;
     border-bottom: 1px solid rgba(215, 217, 245, 0.502);
     -webkit-transition: all ease 0.3s;
-    -moz-transition: all ease 0.3s;
     transition: all ease 0.3s;
 }
 
@@ -8359,8 +8319,6 @@ div[class*="auction"] .custom-button {
     text-transform: uppercase;
     padding: 12px 30px 10px;
     font-size: 18px;
-    background: -moz-linear-gradient(90deg, #ff8612 0%, #ff7612 100%);
-    background: -ms-linear-gradient(90deg, #ff8612 0%, #ff7612 100%);
     background: -webkit-linear-gradient(90deg, #ff8612 0%, #ff7612 100%);
     box-shadow: -1.04px 4.891px 20px 0px rgba(69, 49, 183, 0.5);
     font-family: "Roboto", sans-serif;
@@ -8396,8 +8354,6 @@ div[class*="auction"] .custom-button {
 }
 
 .custom-button.active:hover {
-    background: -moz-linear-gradient(90deg, #ff8612 0%, #ff7612 100%);
-    background: -ms-linear-gradient(90deg, #ff8612 0%, #ff7612 100%);
     background: -webkit-linear-gradient(90deg, #ff8612 0%, #ff7612 100%);
     box-shadow: -1.04px 4.891px 20px 0px rgba(69, 49, 183, 0.5);
     border-color: #ee4730;
@@ -8405,9 +8361,7 @@ div[class*="auction"] .custom-button {
 }
 
 .custom-button.yellow {
-    background: -moz-linear-gradient(92deg, #ff8359 0%, #ffdf40 100%);
     background: -webkit-linear-gradient(92deg, #ff8359 0%, #ffdf40 100%);
-    background: -ms-linear-gradient(92deg, #ff8359 0%, #ffdf40 100%);
     box-shadow: 0px 19px 56px 0px rgba(0, 0, 0, 0.2);
 }
 
@@ -8422,9 +8376,7 @@ div[class*="auction"] .custom-button {
 }
 
 .custom-button.pink {
-    background: -moz-linear-gradient(135deg, #ff63de 0%, #d843e2 44%, #b122e6 100%);
     background: -webkit-linear-gradient(135deg, #ff63de 0%, #d843e2 44%, #b122e6 100%);
-    background: -ms-linear-gradient(135deg, #ff63de 0%, #d843e2 44%, #b122e6 100%);
     box-shadow: 0px 8px 8px 0px rgba(0, 0, 0, 0.2);
     text-transform: capitalize;
 }
@@ -8626,8 +8578,6 @@ button.custom-button {
 
 .normal-button:hover {
     color: #ffffff;
-    background: -moz-linear-gradient(90deg, #ff8612 0%, #ff7612 100%);
-    background: -ms-linear-gradient(90deg, #ff8612 0%, #ff7612 100%);
     background: -webkit-linear-gradient(90deg, #ff8612 0%, #ff7612 100%);
     box-shadow: -1.04px 4.891px 20px 0px rgba(69, 49, 183, 0.5);
 }
@@ -8833,8 +8783,6 @@ button.custom-button {
 .button-3:hover {
     color: #ffffff;
     border-color: transparent;
-    background: -ms-linear-gradient(-65deg, #c165dd 0%, #1153fc 100%);
-    background: -moz-linear-gradient(-65deg, #c165dd 0%, #1153fc 100%);
     background: -webkit-linear-gradient(-65deg, #c165dd 0%, #1153fc 100%);
     box-shadow: 0px 7px 24px 0px rgba(18, 83, 252, 0.51);
 }
@@ -9049,7 +8997,6 @@ iframe {
     -ms-box-shadow: 0 5px 30px 0px rgba(0, 0, 0, 0.1);
     -webkit-transition: all 0.4s;
     -o-transition: all 0.4s;
-    -moz-transition: all 0.4s;
     transition: all 0.4s;
 }
 
@@ -9096,7 +9043,6 @@ iframe {
     text-transform: uppercase;
     -webkit-transition: all 0.4s;
     -o-transition: all 0.4s;
-    -moz-transition: all 0.4s;
     transition: all 0.4s;
     box-shadow: 0 10px 30px 0px rgba(189, 89, 212, 0.5);
     -moz-box-shadow: 0 10px 30px 0px rgba(189, 89, 212, 0.5);
@@ -18488,7 +18434,6 @@ iframe {
     width: 100%;
     -webkit-transition: all 0.6s;
     -o-transition: all 0.6s;
-    -moz-transition: all 0.6s;
     transition: all 0.6s;
 }
 
@@ -18529,56 +18474,48 @@ iframe {
 .trans-0-1 {
     -webkit-transition: all 0.1s;
     -o-transition: all 0.1s;
-    -moz-transition: all 0.1s;
     transition: all 0.1s;
 }
 
 .trans-0-2 {
     -webkit-transition: all 0.2s;
     -o-transition: all 0.2s;
-    -moz-transition: all 0.2s;
     transition: all 0.2s;
 }
 
 .trans-0-3 {
     -webkit-transition: all 0.3s;
     -o-transition: all 0.3s;
-    -moz-transition: all 0.3s;
     transition: all 0.3s;
 }
 
 .trans-0-4 {
     -webkit-transition: all 0.4s;
     -o-transition: all 0.4s;
-    -moz-transition: all 0.4s;
     transition: all 0.4s;
 }
 
 .trans-0-5 {
     -webkit-transition: all 0.5s;
     -o-transition: all 0.5s;
-    -moz-transition: all 0.5s;
     transition: all 0.5s;
 }
 
 .trans-0-6 {
     -webkit-transition: all 0.6s;
     -o-transition: all 0.6s;
-    -moz-transition: all 0.6s;
     transition: all 0.6s;
 }
 
 .trans-0-9 {
     -webkit-transition: all 0.9s;
     -o-transition: all 0.9s;
-    -moz-transition: all 0.9s;
     transition: all 0.9s;
 }
 
 .trans-1-0 {
     -webkit-transition: all 1s;
     -o-transition: all 1s;
-    -moz-transition: all 1s;
     transition: all 1s;
 }
 

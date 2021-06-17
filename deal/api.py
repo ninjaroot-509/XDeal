@@ -49,14 +49,69 @@ class RetraitViewSet(viewsets.ModelViewSet):
     serializer_class = RetraitSerializer
     filterset_fields = ('__all__')
 
-class CategoryViewSet(viewsets.ModelViewSet):
-    queryset = Category.objects.filter(is_active=True)
+class CategoryProdViewSet(viewsets.ModelViewSet):
+    queryset = CategoryProd.objects.filter(is_active=True)
     # .order_by('?')
     permissions_classes = [
         permissions.AllowAny
     ]
-    serializer_class = CategorySerializer
+    serializer_class = CategoryProdSerializer
     filterset_fields = ('is_active',)
+
+class CategoryStoreViewSet(viewsets.ModelViewSet):
+    queryset = CategoryStore.objects.filter(is_active=True)
+    # .order_by('?')
+    permissions_classes = [
+        permissions.AllowAny
+    ]
+    serializer_class = CategoryStoreSerializer
+    filterset_fields = ('is_active',)
+
+class CategoryWorkViewSet(viewsets.ModelViewSet):
+    queryset = CategoryWork.objects.filter(is_active=True)
+    # .order_by('?')
+    permissions_classes = [
+        permissions.AllowAny
+    ]
+    serializer_class = CategoryWorkSerializer
+    filterset_fields = ('is_active',)
+
+class ItemViewSet(viewsets.ModelViewSet):
+    queryset = Item.objects.filter(is_active=True)
+    # .order_by('?')
+    permissions_classes = [
+        permissions.AllowAny
+    ]
+    serializer_class = ItemSerializer
+    filterset_fields = ('is_active',)
+
+class BoutiqueViewSet(viewsets.ModelViewSet):
+    queryset = Boutique.objects.filter()
+    # .order_by('?')
+    permissions_classes = [
+        permissions.AllowAny
+    ]
+    serializer_class = BoutiqueSerializer
+    # filterset_fields = ('is_active',)
+
+
+class LiveBidProViewSet(viewsets.ModelViewSet):
+    queryset = LiveBidPro.objects.filter()
+    # .order_by('?')
+    permissions_classes = [
+        permissions.AllowAny
+    ]
+    serializer_class = LiveBidProSerializer
+    # filterset_fields = ('is_active',)
+
+class LiveBidWorkViewSet(viewsets.ModelViewSet):
+    queryset = LiveBidWork.objects.filter()
+    # .order_by('?')
+    permissions_classes = [
+        permissions.AllowAny
+    ]
+    serializer_class = LiveBidWorkSerializer
+    # filterset_fields = ('is_active',)
 
 class RegisterAPI(generics.GenericAPIView):
     serializer_class = RegisterSerializer

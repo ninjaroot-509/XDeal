@@ -27,10 +27,75 @@ class RetraitSerializer(serializers.ModelSerializer):
         fields = '__all__'
         # read_only_fields = ('user',)
 
-class CategorySerializer(serializers.ModelSerializer):
+class CategoryProdSerializer(serializers.ModelSerializer):
     class Meta:
-        model = Category
+        model = CategoryProd
         fields = '__all__'
+
+class CategoryStoreSerializer(serializers.ModelSerializer):
+    class Meta:
+        model = CategoryStore
+        fields = '__all__'
+
+class CategoryWorkSerializer(serializers.ModelSerializer):
+    class Meta:
+        model = CategoryWork
+        fields = '__all__'
+
+class OrderSerializer(serializers.ModelSerializer):
+    class Meta:
+        model = Order
+        fields = '__all__'
+
+class ItemSerializer(serializers.ModelSerializer):
+    class Meta:
+        model = Item
+        fields = '__all__'
+
+class BoutiqueSerializer(serializers.ModelSerializer):
+    class Meta:
+        model = Boutique
+        fields = '__all__'
+        
+class LiveBidProSerializer(serializers.ModelSerializer):
+    class Meta:
+        model = LiveBidPro
+        fields = '__all__'
+
+class LiveBidWorkSerializer(serializers.ModelSerializer):
+    class Meta:
+        model = LiveBidWork
+        fields = '__all__'
+
+class BidWorkSerializer(serializers.ModelSerializer):
+    bid_work = LiveBidProSerializer(read_only=True, many=True)
+    city_display = serializers.CharField(
+        source='get_city_display'
+    )
+    cate_name = serializers.CharField(
+        source='category.title'
+    )
+    # get_image = serializers.ImageField(source='image')
+    class Meta:
+        model = BidWork
+        fields = '__all__'
+
+class BidProSerializer(serializers.ModelSerializer):
+    bid_prod = LiveBidProSerializer(read_only=True, many=True)
+    etat_display = serializers.CharField(
+        source='get_etat_display'
+    )
+    size_display = serializers.CharField(
+        source='get_size_display'
+    )
+    city_display = serializers.CharField(
+        source='get_city_display'
+    )
+    # get_image = serializers.ImageField(source='image')
+    class Meta:
+        model = BidPro
+        fields = '__all__'
+
 
 class UserSerializer(serializers.ModelSerializer):
     class Meta: 
