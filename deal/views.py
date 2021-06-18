@@ -42,7 +42,6 @@ class GlobalBid(APIView):
         serializer1 = BidWorkSerializer(work, many=True)
         sera = serializer.data + serializer1.data
         random.shuffle(sera)
-        print(sera)
         return JsonResponse(sera, safe=False)
 
 class WalletView(APIView):

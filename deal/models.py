@@ -142,7 +142,7 @@ class BidPro(models.Model):
                                related_name='bid_prod_auth', on_delete=models.CASCADE)
     title = models.CharField(max_length=100)
     prix_estimation = models.FloatField()
-    category = models.ForeignKey(CategoryProd, on_delete=models.CASCADE)
+    category = models.ForeignKey(CategoryProd, related_name='cate_prod_bid', on_delete=models.CASCADE)
     etat = models.CharField(choices=ETATS_CHOICES_BID_PROD, max_length=1)
     size = models.CharField(choices=SIZE_CHOICES_BID_PROD, max_length=3)
     slug = AutoSlugField(populate_from='title', unique_with=['title'], unique=True)
@@ -329,7 +329,7 @@ class Item(models.Model):
     prix = models.FloatField()
     prix_reduction = models.FloatField(blank=True, null=True)
     # size = models.CharField(max_length=100, blank=True, null=True)
-    category = models.ForeignKey(CategoryProd, on_delete=models.CASCADE)
+    category = models.ForeignKey(CategoryProd, related_name='cate_prod', on_delete=models.CASCADE)
     etat = models.CharField(choices=ETATS_CHOICES, max_length=1)
     label = models.CharField(choices=LABEL_CHOICES, max_length=1)
     # livraison = models.CharField(choices=LIVRAISON_CHOICES, max_length=1)
@@ -560,7 +560,8 @@ def save_user_wallet(sender, instance, **kwargs):
 
 class CashBack(models.Model):
     user = models.OneToOneField(settings.AUTH_USER_MODEL,on_delete=models.CASCADE)
-    montant = models.FloatField(default=0)
+    montant = models.FloatField(default=0
+    )
 
     class Meta:
         verbose_name = 'CashBack Liste'

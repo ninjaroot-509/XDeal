@@ -48,6 +48,18 @@ class OrderSerializer(serializers.ModelSerializer):
         fields = '__all__'
 
 class ItemSerializer(serializers.ModelSerializer):
+    etat_display = serializers.CharField(
+        source='get_etat_display'
+    )
+    size_display = serializers.CharField(
+        source='get_size_display'
+    )
+    city_display = serializers.CharField(
+        source='boutique.get_city_display'
+    )
+    addresse = serializers.CharField(
+        source='boutique.addresse'
+    )
     class Meta:
         model = Item
         fields = '__all__'

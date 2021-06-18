@@ -34,11 +34,12 @@ const BidTable = () => {
     return (
         <>
             {/* <!--============= Upcoming Auction Section Starts Here =============--> */}
-            <section className="upcoming-auction padding-top">
+            <section className="upcoming-auction padding-top padding-bottom">
                 <div className="container">
                     <div className="section-header">
                         <h2 className="title">Ventes aux enchères</h2>
-                        <p>Vous êtes invités à acheter ou à participer à l'une de nos prochaines ventes aux enchères.</p>
+                        {/* <p>Vous êtes invités à acheter ou à participer à l'une de nos prochaines ventes aux enchères.</p> */}
+                        <p>Enchérissez et gagnez de bonnes affaires, notre processus d'enchères est simple, efficace et transparent</p>
                     </div>
                 </div>
                 <div className="filter-wrapper">
@@ -94,7 +95,7 @@ const BidTable = () => {
                                                 }
                                                 </span>
                                                 <span className="list-item">
-                                                    <span className="list-id">Position</span> {item.city_display}
+                                                    <span className="list-id">Adresse</span> {item.city_display}, {item.addresse}
                                                 </span>
                                             </div>
                                         </div>

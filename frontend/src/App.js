@@ -6,12 +6,16 @@ import './css/nice-select.css';
 import './css/owl.min.css';
 import './css/magnific-popup.css';
 import './css/jquery-ui.min.css';
+import 'owl.carousel/dist/assets/owl.carousel.css';
+import 'owl.carousel/dist/assets/owl.theme.default.css';
 // import 'bootswatch/dist/materia/bootstrap.min.css';
 // import history from './history';
 // import { Router } from "react-router";
 import { Route, Switch, HashRouter as Router } from 'react-router-dom'
 
 import Home from './Views/Home';
+import BidDetail from './Views/BidDetail';
+// import ProdDetail from './Views/ProdDetail';
 import Navbar from './Components/Header/Navbar';
 import NotFound from './Views/NotFound';
 // import Categories from './Views/Categories';
@@ -51,6 +55,7 @@ function App() {
           
           <Switch>
             <PrivateRoute exact path="/" component={Home} />
+            <PrivateRoute exact path="/enchere/:id" component={BidDetail} />
             {/* <PrivateRoute exact path="/spin" component={SpinHome} />
             <PrivateRoute path="/category/:id" component={Categories} /> */}
             <PublicRoute path="/login" component={Login} />

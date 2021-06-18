@@ -5,9 +5,8 @@ import request from '../Components/Common/HttpRequests'
 import { Link } from 'react-router-dom';
 import Skeleton from 'react-loading-skeleton';
 import OwlCarousel from 'react-owl-carousel';
-import 'owl.carousel/dist/assets/owl.carousel.css';
-import 'owl.carousel/dist/assets/owl.theme.default.css';
 import BidTable from './BidTable'
+import ProdSection1 from './ProdSection1';
 
 const Home = () => {
     const [widthdl, setWidth] = useState(window.innerWidth);
@@ -113,6 +112,10 @@ const Home = () => {
                 {/* bid table */}
                 <BidTable />
                 {/* end bid */}
+
+                {/* prod table */}
+                <ProdSection1 />
+                {/* end prod */}
 
 
 
@@ -570,179 +573,6 @@ const Home = () => {
             </section>
             {/* <!--============= Watches Auction Section Ends Here =============--> */}
 
-
-            {/* <!--============= Popular Auction Section Starts Here =============--> */}
-            <section className="popular-auction padding-top pos-rel">
-                <div className="popular-bg bg_img" 
-                style={{backgroundImage: "url(" + "http://188.225.18.145/assets/images/auction/popular/popular-bg.png" + ")"}}></div>
-                <div className="container">
-                    <div className="section-header cl-white">
-                        <span className="cate">Closing Within 24 Hours</span>
-                        <h2 className="title">Popular Auctions</h2>
-                        <p>Bid and win great deals,Our auction process is simple, efficient, and transparent.</p>
-                    </div>
-                    <div className="popular-auction-wrapper">
-                        <div className="row justify-content-">
-                            <div className="col-lg-6">
-                                <div className="auction-item-3">
-                                    <div className="auction-thumb">
-                                        <Link to="/"><img src="http://188.225.18.145/assets/images/auction/popular/auction-1.jpg" alt="popular"/></Link>
-                                        <Link to="/" className="bid"><i className="fas fa-gavel"></i></Link>
-                                    </div>
-                                    <div className="auction-content">
-                                        <h6 className="title">
-                                            <Link to="/">Apple Macbook Pro Laptop</Link>
-                                        </h6>
-                                        <div className="bid-amount">
-                                            <div className="icon">
-                                                <i className="fas fa-gavel"></i>
-                                            </div>
-                                            <div className="amount-content">
-                                                <div className="current">Current Bid</div>
-                                                <div className="amount">$876.00</div>
-                                            </div>
-                                        </div>
-                                        <div className="bids-area">
-                                            Total Bids : <span className="total-bids">130 Bids</span>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                            <div className="col-lg-6">
-                                <div className="auction-item-3">
-                                    <div className="auction-thumb">
-                                        <Link to="/"><img src="http://188.225.18.145/assets/images/auction/popular/auction-2.jpg" alt="popular"/></Link>
-                                        <Link to="/" className="bid"><i className="fas fa-gavel"></i></Link>
-                                    </div>
-                                    <div className="auction-content">
-                                        <h6 className="title">
-                                            <Link to="/">Canon EOS Rebel T6I
-                                                Digital Camera</Link>
-                                        </h6>
-                                        <div className="bid-amount">
-                                            <div className="icon">
-                                                <i className="fas fa-gavel"></i>
-                                            </div>
-                                            <div className="amount-content">
-                                                <div className="current">Current Bid</div>
-                                                <div className="amount">$876.00</div>
-                                            </div>
-                                        </div>
-                                        <div className="bids-area">
-                                            Total Bids : <span className="total-bids">130 Bids</span>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                            <div className="col-lg-6">
-                                <div className="auction-item-3">
-                                    <div className="auction-thumb">
-                                        <Link to="/"><img src="http://188.225.18.145/assets/images/auction/popular/auction-3.jpg" alt="popular"/></Link>
-                                        <Link to="/" className="bid"><i className="fas fa-gavel"></i></Link>
-                                    </div>
-                                    <div className="auction-content">
-                                        <h6 className="title">
-                                            <Link to="/">14k Gold Geneve Watch,
-                                                24.5g</Link>
-                                        </h6>
-                                        <div className="bid-amount">
-                                            <div className="icon">
-                                                <i className="fas fa-gavel"></i>
-                                            </div>
-                                            <div className="amount-content">
-                                                <div className="current">Current Bid</div>
-                                                <div className="amount">$876.00</div>
-                                            </div>
-                                        </div>
-                                        <div className="bids-area">
-                                            Total Bids : <span className="total-bids">130 Bids</span>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                            <div className="col-lg-6">
-                                <div className="auction-item-3">
-                                    <div className="auction-thumb">
-                                        <Link to="/"><img src="http://188.225.18.145/assets/images/auction/popular/auction-4.jpg" alt="popular"/></Link>
-                                        <Link to="/" className="bid"><i className="fas fa-gavel"></i></Link>
-                                    </div>
-                                    <div className="auction-content">
-                                        <h6 className="title">
-                                            <Link to="/">14K White Gold 185.60
-                                                Grams 5.95 Carats</Link>
-                                        </h6>
-                                        <div className="bid-amount">
-                                            <div className="icon">
-                                                <i className="fas fa-gavel"></i>
-                                            </div>
-                                            <div className="amount-content">
-                                                <div className="current">Current Bid</div>
-                                                <div className="amount">$876.00</div>
-                                            </div>
-                                        </div>
-                                        <div className="bids-area">
-                                            Total Bids : <span className="total-bids">130 Bids</span>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                            <div className="col-lg-6">
-                                <div className="auction-item-3">
-                                    <div className="auction-thumb">
-                                        <Link to="/"><img src="http://188.225.18.145/assets/images/auction/popular/auction-5.jpg" alt="popular"/></Link>
-                                        <Link to="/" className="bid"><i className="fas fa-gavel"></i></Link>
-                                    </div>
-                                    <div className="auction-content">
-                                        <h6 className="title">
-                                            <Link to="/">2009 Toyota Prius
-                                                (Medford, NY 11763)</Link>
-                                        </h6>
-                                        <div className="bid-amount">
-                                            <div className="icon">
-                                                <i className="fas fa-gavel"></i>
-                                            </div>
-                                            <div className="amount-content">
-                                                <div className="current">Current Bid</div>
-                                                <div className="amount">$876.00</div>
-                                            </div>
-                                        </div>
-                                        <div className="bids-area">
-                                            Total Bids : <span className="total-bids">130 Bids</span>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                            <div className="col-lg-6">
-                                <div className="auction-item-3">
-                                    <div className="auction-thumb">
-                                        <Link to="/"><img src="http://188.225.18.145/assets/images/auction/popular/auction-6.jpg" alt="popular"/></Link>
-                                        <Link to="/" className="bid"><i className="fas fa-gavel"></i></Link>
-                                    </div>
-                                    <div className="auction-content">
-                                        <h6 className="title">
-                                            <Link to="/">.6 Gram Pure Gold
-                                                Nugget</Link>
-                                        </h6>
-                                        <div className="bid-amount">
-                                            <div className="icon">
-                                                <i className="fas fa-gavel"></i>
-                                            </div>
-                                            <div className="amount-content">
-                                                <div className="current">Current Bid</div>
-                                                <div className="amount">$876.00</div>
-                                            </div>
-                                        </div>
-                                        <div className="bids-area">
-                                            Total Bids : <span className="total-bids">130 Bids</span>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </section>
-            {/* <!--============= Popular Auction Section Ends Here =============--> */}
 
 
             {/* <!--============= Coins and Bullion Auction Section Starts Here =============--> */}
