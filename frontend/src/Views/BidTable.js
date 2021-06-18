@@ -2,6 +2,7 @@ import React, { useState, useEffect, useRef } from 'react'
 import request from '../Components/Common/HttpRequests'
 import { getUser, getToken } from '../Components/Common/Auth/Sessions'
 import { Link } from 'react-router-dom';
+import moment from 'moment';
 import axios from 'axios'
 import { useToasts } from 'react-toast-notifications';
 
@@ -148,16 +149,13 @@ const BidTable = () => {
                                                         <span className="left">Offres totales</span>{item.bid_work.length}
                                                     </span>
                                                     <span className="item">
-                                                        <span className="left">Dernière offre </span>{item.bid_work[0]['created_on']}
+                                                        <span className="left">Dernière offre </span>{moment(item.bid_work[0]['created_on']).startOf('hour').fromNow()}
                                                     </span>
                                                 </div>  
                                                 :
                                                 <div className="bid-count-area">
                                                     <span className="item">
                                                         <span className="left">Offres totales</span>0
-                                                    </span>
-                                                    <span className="item">
-                                                        <span className="left">Dernière offre </span>0
                                                     </span>
                                                 </div>
                                             :
@@ -167,7 +165,7 @@ const BidTable = () => {
                                                         <span className="left">Offres totales</span>{item.bid_prod.length}
                                                     </span>
                                                     <span className="item">
-                                                        <span className="left">Dernière offre </span>{item.bid_prod[0]['created_on']}
+                                                        <span className="left">Dernière offre </span>{moment(item.bid_prod[0]['created_on']).startOf('hour').fromNow()}
                                                     </span>
                                                 </div>
                                                 :
@@ -175,16 +173,13 @@ const BidTable = () => {
                                                     <span className="item">
                                                         <span className="left">Offres totales</span>0
                                                     </span>
-                                                    <span className="item">
-                                                        <span className="left">Dernière offre </span>0
-                                                    </span>
                                                 </div>
                                         }
                                     </div>
                                     <div className="auction-bidding">
                                         <span className="bid-title">{item.is_work? 'Ce travail' : "L'enchère"} terminera dans</span>
                                         <div className="countdown">
-                                            24h
+                                        {moment(item.end_at).endOf('hour').fromNow()}
                                         </div>
                                         <div className="bid-incr">
                                         {item.is_work?

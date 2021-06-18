@@ -558,6 +558,26 @@ def create_user_wallet(sender, instance, created, **kwargs):
 def save_user_wallet(sender, instance, **kwargs):
     instance.wallet.save()
 
+class CashBack(models.Model):
+    user = models.OneToOneField(settings.AUTH_USER_MODEL,on_delete=models.CASCADE)
+    montant = models.FloatField(default=0)
+
+    class Meta:
+        verbose_name = 'CashBack Liste'
+        verbose_name_plural = 'Listes des CashBack'
+
+    def __str__(self):
+        return '{} a {} Gourdes'.format(self.user.username, self.montant) # TODO
+
+@receiver(post_save, sender=settings.AUTH_USER_MODEL)
+def create_user_cashback(sender, instance, created, **kwargs):
+    if created:
+        CashBack.objects.create(user=instance)
+
+@receiver(post_save, sender=settings.AUTH_USER_MODEL)
+def save_user_cashback(sender, instance, **kwargs):
+    instance.cashback.save()
+
 class WalletRequested(models.Model):
     user = models.ForeignKey(settings.AUTH_USER_MODEL,on_delete=models.CASCADE)
     montant = models.FloatField(default=0)

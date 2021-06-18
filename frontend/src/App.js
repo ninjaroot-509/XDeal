@@ -32,6 +32,7 @@ import { ThemeProvider } from 'styled-components';
 import { lightTheme, darkTheme } from './themes/theme';
 import { GlobalStyles } from './themes/global';
 import { useDarkMode } from './themes/useDarkMode';
+import 'moment/locale/fr'
 
 function App() {
   const [theme, toggleTheme] = useDarkMode();
