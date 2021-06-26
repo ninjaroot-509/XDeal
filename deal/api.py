@@ -96,22 +96,20 @@ class BoutiqueViewSet(viewsets.ModelViewSet):
 
 
 class LiveBidProViewSet(viewsets.ModelViewSet):
-    queryset = LiveBidPro.objects.filter()
-    # .order_by('?')
+    queryset = LiveBidPro.objects.filter().order_by('-prix')
     permissions_classes = [
         permissions.AllowAny
     ]
     serializer_class = LiveBidProSerializer
-    # filterset_fields = ('is_active',)
+    filterset_fields = ('bid',)
 
 class LiveBidWorkViewSet(viewsets.ModelViewSet):
-    queryset = LiveBidWork.objects.filter()
-    # .order_by('?')
+    queryset = LiveBidWork.objects.filter().order_by('-prix')
     permissions_classes = [
         permissions.AllowAny
     ]
     serializer_class = LiveBidWorkSerializer
-    # filterset_fields = ('is_active',)
+    filterset_fields = ('bid',)
 
 class RegisterAPI(generics.GenericAPIView):
     serializer_class = RegisterSerializer

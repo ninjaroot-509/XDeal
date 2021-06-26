@@ -70,6 +70,9 @@ class BoutiqueSerializer(serializers.ModelSerializer):
         fields = '__all__'
         
 class LiveBidProSerializer(serializers.ModelSerializer):
+    user_name = serializers.CharField(
+        source='user.username'
+    )
     class Meta:
         model = LiveBidPro
         fields = '__all__'

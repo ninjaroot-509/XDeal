@@ -22,6 +22,8 @@ router.register('live-work-deal', LiveBidWorkViewSet, 'live-work-deal' )
 urlpatterns = [
     url(r'^profile/$', ProfileUpdateView.as_view()),
     url(r'^deals/$', GlobalBid.as_view()),
+    url(r'^deal-detail/$', DealDetail.as_view()),
+    url(r'^new-bid/$', NewBidDetail.as_view()), 
     url(r'^depot/$', WalletFormView.as_view()),
     url(r'^retrait/$', RetraitView.as_view()),
     url(r'^wallet/$', WalletView.as_view()),

@@ -10,7 +10,7 @@ export default function PublicRoute({ component: Component, ...rest }) {
                     (props) => !getToken() ?
                         <Component {...props } /> 
                     :
-                        <Redirect to={{ pathname: '/quiz' }}/>
+                        <Redirect to={{ pathname: '/' }}/>
                 } 
             />
         )

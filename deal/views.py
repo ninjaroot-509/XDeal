@@ -21,6 +21,7 @@ from django.db.models import F
 from knox.models import AuthToken
 from django.shortcuts import get_object_or_404
 from django.shortcuts import redirect
+from rest_framework import status
 
 def view_404(request, exception=None):
     # make a redirect to homepage
@@ -44,6 +45,38 @@ class GlobalBid(APIView):
         random.shuffle(sera)
         return JsonResponse(sera, safe=False)
 
+class DealDetail(APIView):
+    def get(self, request, format=None):
+        ida = request.GET.get("id")
+        bidDetay = get_object_or_404(BidPro, id=ida, is_active=True)
+        serializer = BidProSerializer(bidDetay) 
+        return JsonResponse(serializer.data, safe=False)
+
+class NewBidDetail(APIView):
+    def post(self, request, format=None):
+        pk = request.GET.get('pk', None)
+        if pk != None:
+            user = Profile.objects.get(user=pk)
+        else:
+            # token = request.META.get('HTTP_AUTHORIZATION', '')
+            token = request.META.get('HTTP_AUTHORIZATION', '').split()
+            key = token[1].lower()[0:8]
+            tokenview = get_object_or_404(AuthToken, token_key=key).user.id
+            # tokenview = AuthToken.objects.get(token_key=key).user
+            user = User.objects.get(pk=tokenview)
+        montant = request.data.get("montant", None)
+        bidla = request.data.get("bidla", None)
+        getBidP = get_object_or_404(LiveBidPro, user=user, bid=bidla)
+        getBidPrix = LiveBidPro.objects.filter(bid=bidla).order_by('-prix').first()
+        if int(montant) > int(getBidPrix.bid.prix_estimation) and int(montant) > int(getBidPrix.prix):
+            if getBidP:
+                LiveBidPro.objects.filter(user=user, bid=bidla).update(prix=montant, updated_on=datetime.now())
+            else:
+                LiveBidPro.objects.create(user=user,prix=montant, bid=bidla)
+        else:
+            return JsonResponse({'status': 0, 'message': 'errorrr!!!'}, status=status.HTTP_400_BAD_REQUEST)
+        return JsonResponse({'status': 1, 'message': 'success!!'})
+
 class WalletView(APIView):
     def get_object(self, pk):
         try:
@@ -63,7 +96,7 @@ class WalletView(APIView):
             # tokenview = AuthToken.objects.get(token_key=key).user
             user = Wallet.objects.get(user=tokenview)
         if not user:
-            return JsonResponse({'status': 0, 'message': 'User with this id not found'})
+            return JsonResponse({'status': 0, 'message': 'User with this id not found'}, status=status.HTTP_400_BAD_REQUEST)
 
         # You have a serializer that you specified which fields should be available in fo
         serializer = WalletSerializer(user)
@@ -93,12 +126,12 @@ class WalletView(APIView):
                 Wallet.objects.filter(user=user).update(montant=F('montant') - montantconver)
                 Coin.objects.filter(user=user).update(coins=F('coins') + coin)
             else:
-                return JsonResponse({'status': 0, 'message': 'inssuffisance du capitale'})
+                return JsonResponse({'status': 0, 'message': 'inssuffisance du capitale'}, status=status.HTTP_400_BAD_REQUEST)
         if montant:
             if int(getwallet.montant) >= montant:
                 Wallet.objects.filter(user=user).update(montant=F('montant') - montant)
             else:
-                return JsonResponse({'status': 0, 'message': 'inssuffisance du capitale'})
+                return JsonResponse({'status': 0, 'message': 'inssuffisance du capitale'}, status=status.HTTP_400_BAD_REQUEST)
         if montantquiz:
             kan = 10
             pricehere = int(montantquiz) / int(kan)
@@ -126,7 +159,7 @@ class ProfileUpdateView(APIView):
             print(tokenview)
             user = Profile.objects.get(user=tokenview)
         if not user:
-            return JsonResponse({'status': 0, 'message': 'User with this id not found'})
+            return JsonResponse({'status': 0, 'message': 'User with this id not found'}, status=status.HTTP_400_BAD_REQUEST)
 
         # You have a serializer that you specified which fields should be available in fo
         serializer = ProfileSerializer(user)
@@ -176,7 +209,7 @@ class ProfileUpdateView(APIView):
                 userProfile.save()
                 return JsonResponse({'status': 1, 'message': 'Your profile updated successfully!'})
             else:
-                return JsonResponse({'status': 0, 'message': 'username existe deja'})
+                return JsonResponse({'status': 0, 'message': 'username existe deja'}, status=status.HTTP_400_BAD_REQUEST)
         else:
             if username:
                 user.username = username
@@ -231,7 +264,7 @@ class MoncashView(APIView):
             WalletRequested.objects.filter(ref_code=order_id).update(is_complete=True)
             return JsonResponse({'status': 1, 'message': 'wallet success'})
         else:
-            return JsonResponse({'status': 0, 'message': 'wallet error'})
+            return JsonResponse({'status': 0, 'message': 'wallet error'}, status=status.HTTP_400_BAD_REQUEST)
 
 class RetraitView(APIView):
     def get(self, request, format=None):
@@ -246,7 +279,7 @@ class RetraitView(APIView):
             # tokenview = AuthToken.objects.get(token_key=key).user
             user = Retrait.objects.get(user=tokenview)
         if not user:
-            return JsonResponse({'status': 0, 'message': 'User with this id not found'})
+            return JsonResponse({'status': 0, 'message': 'User with this id not found'}, status=status.HTTP_400_BAD_REQUEST)
 
         # You have a serializer that you specified which fields should be available in fo
         serializer = RetraitSerializer(user, many=True)

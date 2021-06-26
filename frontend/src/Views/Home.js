@@ -7,6 +7,7 @@ import Skeleton from 'react-loading-skeleton';
 import OwlCarousel from 'react-owl-carousel';
 import BidTable from './BidTable'
 import ProdSection1 from './ProdSection1';
+import BoutiqueSection from './BoutiqueSection';
 
 const Home = () => {
     const [widthdl, setWidth] = useState(window.innerWidth);
@@ -62,52 +63,9 @@ const Home = () => {
 
 
             <div className="browse-section ash-bg">
-                {/* <!--============= Hightlight Slider Section Starts Here =============--> */}
-                <div className="browse-slider-section mt--140">
-                    <div className="container">
-                        <div className="section-header-2 cl-white mb-4">
-                            <div className="left">
-                                <h6 className="title pl-0 w-100">Parcourir les points forts</h6>
-                            </div>
-                            <div className="slider-nav">
-                                <Link to="/" className="bro-prev"><i className="fas fa-arrow-left"></i></Link>
-                                <Link to="/" className="bro-next active"><i className="fas fa-arrow-right"></i></Link>
-                            </div>
-                        </div>
-                        <div className="m--15">
-                            <OwlCarousel loop autoplay dots={false} items={`${widthdl <= 650? 1 : widthdl <= 720? 2 : widthdl <= 850? 3 : widthdl <= 1000? 4 : 5}`} animateIn className="browse-slider owl-theme">
-                                <Link to="/" className="browse-item">
-                                    <img src="http://188.225.18.145/assets/images/auction/01.png" alt="auction"/>
-                                    <span className="info">Vehicles</span>
-                                </Link>
-                                <Link to="/" className="browse-item">
-                                    <img src="http://188.225.18.145/assets/images/auction/02.png" alt="auction"/>
-                                    <span className="info">Jewelry</span>
-                                </Link>
-                                <Link to="/" className="browse-item">
-                                    <img src="http://188.225.18.145/assets/images/auction/03.png" alt="auction"/>
-                                    <span className="info">Watches</span>
-                                </Link>
-                                <Link to="/" className="browse-item">
-                                    <img src="http://188.225.18.145/assets/images/auction/04.png" alt="auction"/>
-                                    <span className="info">Electronics</span>
-                                </Link>
-                                <Link to="/" className="browse-item">
-                                    <img src="http://188.225.18.145/assets/images/auction/05.png" alt="auction"/>
-                                    <span className="info">Sports</span>
-                                </Link>
-                                <Link to="/" className="browse-item">
-                                    <img src="http://188.225.18.145/assets/images/auction/06.png" alt="auction"/>
-                                    <span className="info">Real Estate</span>
-                                </Link>
-                            </OwlCarousel>
-                        </div>
-                    </div>
-                </div>
-                {/* <!--============= Hightlight Slider Section Ends Here =============--> */}
-                
-
-
+                {/* boutik section */}
+                <BoutiqueSection />
+                {/* end boutik */}
 
                 {/* bid table */}
                 <BidTable />
