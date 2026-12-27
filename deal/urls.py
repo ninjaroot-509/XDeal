@@ -1,7 +1,7 @@
 from rest_framework import routers
 from .api import *
 from django.urls import path
-from django.conf.urls import url
+from django.urls import re_path
 from django.views.decorators.csrf import csrf_exempt
 from .views import *
 router = routers.DefaultRouter() 
@@ -20,13 +20,13 @@ router.register('live-work-deal', LiveBidWorkViewSet, 'live-work-deal' )
 # router.register(r'depot', WalletRequestedViewSet, 'depot')
 
 urlpatterns = [
-    url(r'^profile/$', ProfileUpdateView.as_view()),
-    url(r'^deals/$', GlobalBid.as_view()),
-    url(r'^deal-detail/$', DealDetail.as_view()),
-    url(r'^new-bid/$', NewBidDetail.as_view()), 
-    url(r'^depot/$', WalletFormView.as_view()),
-    url(r'^retrait/$', RetraitView.as_view()),
-    url(r'^wallet/$', WalletView.as_view()),
+    re_path(r'^profile/$', ProfileUpdateView.as_view()),
+    re_path(r'^deals/$', GlobalBid.as_view()),
+    re_path(r'^deal-detail/$', DealDetail.as_view()),
+    re_path(r'^new-bid/$', NewBidDetail.as_view()), 
+    re_path(r'^depot/$', WalletFormView.as_view()),
+    re_path(r'^retrait/$', RetraitView.as_view()),
+    re_path(r'^wallet/$', WalletView.as_view()),
     path('trasaction/success/', MoncashView.as_view()),
 ]
 

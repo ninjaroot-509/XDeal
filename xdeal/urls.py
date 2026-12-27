@@ -1,6 +1,5 @@
 from django.contrib import admin
 from django.urls import path, include
-from django.conf.urls import url
 from deal.views import index, view_404
 from deal.api import RegisterAPI, LoginAPI, UserAPI
 from knox import views as knox_views
